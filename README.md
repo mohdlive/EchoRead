@@ -1,6 +1,6 @@
 # EchoRead · ورشة «كيف تطوّر لغتك الإنجليزية باستخدام الذكاء الاصطناعي؟»
 
-- ▶️ **التطبيق · The app:** https://mohd-echoread.web.app
+- ▶️ **التطبيق · The app:** https://echoread.web.app
 - 📥 **عرض الورشة PDF · Workshop deck:** https://mohdlive.github.io/EchoRead/deck.pdf
 - 📢 **قناة الواتساب · WhatsApp channel:** https://whatsapp.com/channel/0029Vb9blRRBPzjZ4jjSIY3M
 
@@ -20,7 +20,7 @@ This repository only hosts the workshop deck and poster, and forwards the old li
 
 ## 🎞️ عرض الورشة · Workshop slides
 
-- https://mohd-echoread.web.app/deck
+- https://echoread.web.app/deck
 - https://mohdlive.github.io/EchoRead/deck.html
 
 → / Space: التالي · next · ← السابق · back · F: ملء الشاشة · full screen
