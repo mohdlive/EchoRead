@@ -1,0 +1,1795 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>كيف تطوّر لغتك الإنجليزية باستخدام الذكاء الاصطناعي؟</title><meta name="description" content="عرض ورشة «كيف تطوّر لغتك الإنجليزية باستخدام الذكاء الاصطناعي؟» مع جمعية آفاق للمبادرات المجتمعية · أ. محمد نجيب الهاشم"><meta property="og:title" content="كيف تطوّر لغتك الإنجليزية باستخدام الذكاء الاصطناعي؟"><meta property="og:image" content="https://mohdlive.github.io/EchoRead/workshop-poster.jpg"><meta name="theme-color" content="#0E5E63"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400..900&display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap"><style>
+* { margin: 0 }
+body { font: 32px/1.2 sans-serif }
+body > section { width: 1920px !important; height: 1080px !important; overflow: hidden !important; box-sizing: border-box !important; position: relative; isolation: isolate }
+section[hidden], aside, noscript { display: none !important }
+h1 { font-size: 96px; font-weight: 600 }
+h2 { font-size: 64px; font-weight: 600 }
+h3 { font-size: 44px; font-weight: 600 }
+p, li, h1, h2, h3, td, th { overflow-wrap: break-word; text-wrap: pretty }
+table { width: 100%; border-collapse: separate; border-spacing: 0; border: solid #0003; border-width: 2px 0 0 2px }
+th, td { padding: .35em .6em; text-align: left; border: solid #0003; border-width: 0 2px 2px 0 }
+x-shape, x-icon, x-embed { display: block }
+x-embed { background: #8884 !important }
+/* Workshop deck — the AAFAQ template look: white page, gold geometric band on top,
+   teal & gold waves at the bottom, deep teal headings. Arabic, right-to-left. */
+:root { --i: 0; }
+body { font-family: 'Tajawal', Tahoma, Arial, sans-serif; color: #2C3E3B; }
+
+section { text-align: right; background: #FFFFFF; padding: 150px 128px 180px; counter-increment: page; font-family: 'Tajawal', Tahoma, Arial, sans-serif; color: #2C3E3B; }
+section.tint { background: #F3FAF8; }
+section.dark { background: #0B4A44; color: #E6F3EF; }
+
+/* template chrome */
+.bg-band { position: absolute; left: 0; top: 0; width: 1920px; height: 72px; object-fit: cover; }
+.bg-waves { position: absolute; left: 0; top: 954px; width: 1920px; height: 126px; object-fit: cover; }
+.bg-waves-full { position: absolute; left: 0; top: 797px; width: 1920px; height: 283px; object-fit: cover; }
+.pg { position: absolute; left: 1790px; top: 1018px; width: 90px; height: 40px; font-size: 24px; font-weight: 700; color: #FFFFFF; text-align: center; }
+.pg::after { content: counter(page); }
+
+/* type */
+.eyebrow { font-family: 'Cairo', Tahoma, sans-serif; font-size: 26px; font-weight: 700; color: #8A5D20; line-height: 1.3; margin: 0 0 4px; }
+.title { font-family: 'Cairo', Tahoma, sans-serif; font-size: 56px; font-weight: 800; line-height: 1.25; color: #0B4A44; margin: 0 0 34px; }
+.lead { font-size: 32px; line-height: 1.6; color: #2C3E3B; }
+.txt { font-size: 30px; line-height: 1.6; color: #3A4B48; }
+.small { font-size: 24px; line-height: 1.5; color: #5B6B68; }
+.src { font-size: 24px; line-height: 1.4; color: #6B7A77; }
+.en { direction: ltr; text-align: left; }
+.ltr { direction: ltr; text-align: right; }
+.mono { font-family: 'JetBrains Mono', 'Courier New', monospace; }
+.hl-gold { color: #8A5D20; }
+.hl-teal { color: #0F7F6C; }
+.hl-red { color: #B03A2E; }
+.hl-green { color: #1E7D45; }
+
+/* layout */
+.row { display: flex; flex-direction: row-reverse; gap: 28px; align-items: stretch; }
+.col { display: flex; flex-direction: column; gap: 20px; }
+.grow { flex: 1; }
+.grid2, .grid3, .grid4, .grid5 { display: flex; flex-direction: row-reverse; align-items: stretch; }
+.grid2 > *, .grid3 > *, .grid4 > *, .grid5 > * { flex: 1; min-width: 0; }
+.grid2 { gap: 32px; }
+.grid3 { gap: 28px; }
+.grid4 { gap: 24px; }
+.mgrid { display: flex; flex-direction: column; }
+.frow { display: flex; flex-direction: row-reverse; align-items: stretch; }
+.frow > * { flex: 1; min-width: 0; }
+.fsp { flex: 1; }
+.blist { display: flex; flex-direction: column; gap: 12px; }
+.bl { display: flex; flex-direction: row-reverse; gap: 16px; align-items: flex-start; }
+.bl-dot { width: 12px; height: 12px; border-radius: 6px; background: #B07A33; flex: none; margin-top: 18px; }
+.bl-t { flex: 1; font-size: 30px; line-height: 1.55; color: #2C3E3B; margin: 0; }
+.card.deep .bl-t { color: #E6F3EF; }
+.card.deep .bl-dot { background: #E0B86A; }
+.stage { height: 606px; display: flex; flex-direction: column; }
+.sp-a { flex: 2; }
+.sp-b { flex: 3; }
+.stage-in { flex: none; }
+.stage.full { height: 750px; }
+
+/* cards */
+.card { background: #F1F8F6; border-radius: 24px; padding: 28px 30px; }
+.card.line { background: #FFFFFF; border: 2px solid #D5EAE3; }
+.card.sand { background: #F8F0E1; }
+.card.deep { background: #0B4A44; color: #E6F3EF; }
+.card.good { background: #E8F6EE; border: 2px solid #BFE3CC; }
+.card.bad { background: #FBEDEB; border: 2px solid #F0C9C3; }
+.card h3 { font-family: 'Cairo', Tahoma, sans-serif; font-size: 36px; font-weight: 800; color: #0B4A44; line-height: 1.3; margin: 0 0 8px; }
+.card.deep h3 { color: #FFFFFF; }
+.card .cp { font-size: 28px; line-height: 1.55; color: #3A4B48; }
+.card.deep .cp { color: #D3ECE5; }
+.ico { width: 72px; height: 72px; border-radius: 36px; background: #0B4A44; display: flex; align-items: center; justify-content: center; margin: 0 0 16px auto; }
+.ico x-icon { width: 36px; height: 36px; color: #FFFFFF; }
+.ico.gold { background: #B07A33; }
+.ico.mint { background: #1F9E86; }
+.ico.red { background: #B03A2E; }
+.pill { font-size: 24px; font-weight: 700; padding: 6px 18px; border-radius: 999px; background: #E3F3EE; color: #0B5E52; }
+.pill.gold { background: #F4E6CC; color: #7A5118; }
+.pill.red { background: #F8DEDA; color: #9A2F24; }
+
+/* divider slides */
+.div-wrap { position: absolute; left: 700px; top: 250px; width: 1092px; }
+.div-num { font-family: 'Cairo', Tahoma, sans-serif; font-size: 200px; font-weight: 900; color: #B07A33; line-height: 1; margin: 0; }
+.div-title { font-family: 'Cairo', Tahoma, sans-serif; font-size: 84px; font-weight: 800; color: #0B4A44; line-height: 1.2; margin: 12px 0 18px; }
+.div-sub { font-size: 36px; color: #5B6B68; line-height: 1.5; }
+.div-emblem { position: absolute; left: 170px; top: 240px; width: 440px; height: 390px; opacity: .16; }
+
+/* prompt boxes (English, left-to-right) */
+.prompt { direction: ltr; text-align: left; font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 25px; line-height: 1.55; color: #12403B; background: #F4F8F7; border: 2px solid #D5EAE3; border-radius: 20px; padding: 22px 26px; }
+.prompt.bad { background: #FBF1EF; border-color: #F0C9C3; color: #5E2620; }
+.prompt.good { background: #EEF8F2; border-color: #BFE3CC; color: #18452C; }
+
+/* big numbers */
+.big { font-family: 'Cairo', Tahoma, sans-serif; font-size: 76px; font-weight: 900; line-height: 1.05; color: #0B4A44; margin: 0 0 6px; }
+.big.gold { color: #9A6620; }
+.big.red { color: #B03A2E; }
+
+/* motion */
+@keyframes rise { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: translateY(0px); } }
+@keyframes fadein { from { opacity: 0; } to { opacity: 1; } }
+.rise { animation: rise .6s ease-out both; animation-delay: calc(var(--i) * 110ms); }
+.fade { animation: fadein .8s ease-out both; animation-delay: calc(var(--i) * 110ms); }
+.fragment { opacity: 0; transform: translateY(18px); transition: opacity .45s ease-out, transform .45s ease-out; }
+.fragment.visible { opacity: 1; transform: translateY(0px); }
+
+/* cover */
+.cover-emblem { position: absolute; left: 128px; top: 330px; width: 420px; height: 372px; opacity: .17; }
+.cover-logo { position: absolute; left: 1492px; top: 104px; width: 300px; height: 193px; object-fit: contain; }
+.cover-logo2 { position: absolute; left: 128px; top: 100px; width: 150px; height: 146px; object-fit: contain; }
+.cover-block { position: absolute; left: 560px; top: 318px; width: 1232px; }
+.cover-pill { display: inline-block; margin: 0 0 22px; }
+.cover-title { font-family: 'Cairo', Tahoma, sans-serif; font-size: 80px; font-weight: 900; line-height: 1.25; color: #0B4A44; margin: 0 0 18px; }
+.cover-sub { font-size: 32px; line-height: 1.5; color: #4A5B58; margin: 0 0 28px; }
+.cover-by { font-family: 'Cairo', Tahoma, sans-serif; font-size: 38px; font-weight: 800; color: #0F7F6C; line-height: 1.3; margin: 0 0 6px; }
+.cover-meta { font-size: 28px; line-height: 1.4; color: #5B6B68; }
+.cover-logo2 { height: 165px; }
+
+/* outline */
+.ol-grid, .ol-grid .frow { gap: 26px; }
+.ol-item { display: flex; flex-direction: row-reverse; align-items: center; gap: 20px; background: #F1F8F6; border-radius: 22px; padding: 32px 30px; }
+.ol-item > div { flex: 1; }
+.ol-num { font-family: 'Cairo', Tahoma, sans-serif; font-size: 44px; font-weight: 900; color: #B07A33; width: 70px; flex: none; text-align: center; line-height: 1.1; }
+.ol-h { font-family: 'Cairo', Tahoma, sans-serif; font-size: 33px; font-weight: 800; color: #0B4A44; line-height: 1.3; margin: 0 0 4px; }
+.ol-d { font-size: 26px; color: #5B6B68; line-height: 1.4; }
+
+/* warm-up */
+.warm-card { background: #FFFFFF; border-radius: 28px; padding: 50px 58px; box-shadow: 0 12px 40px rgba(11,74,68,.08); }
+.warm-big { font-family: 'Cairo', Tahoma, sans-serif; font-size: 46px; font-weight: 700; color: #0B4A44; line-height: 1.5; margin: 0 0 18px; }
+.warm-ask { font-family: 'Cairo', Tahoma, sans-serif; font-size: 58px; font-weight: 900; color: #9A6620; line-height: 1.3; }
+.warm-twist { display: flex; flex-direction: row-reverse; align-items: center; gap: 22px; margin-top: 40px; }
+.warm-twist .ico { margin: 0; flex: none; }
+.warm-tw { flex: 1; font-size: 40px; font-weight: 700; color: #9A2F24; line-height: 1.4; }
+.warm-chat { display: inline-block; margin-top: 34px; font-size: 28px; padding: 8px 24px; }
+
+/* what is AI */
+.ai-row { gap: 40px; align-items: center; }
+.ai-text { flex: 1; }
+.nest { position: relative; width: 700px; height: 600px; flex: none; }
+.nest-svg { position: absolute; left: 0; top: 0; width: 700px; height: 600px; }
+.nest-l { position: absolute; left: 130px; width: 440px; text-align: center; font-family: 'Cairo', Tahoma, sans-serif; font-size: 28px; font-weight: 800; color: #0B4A44; line-height: 1.25; }
+.nl1 { top: 34px; }
+.nl2 { top: 170px; }
+.nl3 { top: 310px; }
+.nl4 { left: 250px; width: 200px; top: 460px; color: #FFFFFF; font-size: 26px; }
+
+/* is it intelligent */
+.int-text { flex: 1; }
+.int-demo { width: 760px; flex: none; padding: 32px 36px; }
+.int-h { font-family: 'Cairo', Tahoma, sans-serif; font-size: 34px; font-weight: 800; color: #0B4A44; margin: 0 0 12px; }
+.int-q { font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 34px; color: #12403B; margin: 0 0 18px; }
+.bars { display: flex; flex-direction: column; gap: 12px; margin-bottom: 8px; }
+.bar-row { display: flex; align-items: center; gap: 16px; }
+.bar-lab { width: 130px; flex: none; font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 28px; color: #12403B; }
+.bar { flex: 1; height: 30px; background: #E6EFED; border-radius: 15px; overflow: hidden; }
+.bar-fill { height: 30px; background: #1F9E86; border-radius: 15px; }
+.bar-fill.b2 { background: #B07A33; }
+.bar-fill.b3 { background: #8FA9A4; }
+.bar-val { width: 84px; flex: none; font-size: 26px; font-weight: 700; color: #0B4A44; text-align: right; }
+.int-guess { margin-top: 18px; padding-top: 16px; border-top: 2px dashed #CFE3DD; }
+.int-q2 { font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 28px; color: #12403B; margin: 0 0 8px; }
+.int-cap { font-size: 26px; color: #0F7F6C; font-weight: 700; line-height: 1.5; }
+
+/* timeline 1950-2011 */
+.tl-rail { height: 4px; background: #D5EAE3; border-radius: 2px; margin: 34px 0 0; }
+.tl { display: flex; flex-direction: row-reverse; gap: 22px; margin-top: -38px; }
+.tl > * { flex: 1; min-width: 0; }
+.tl-item { display: flex; flex-direction: column; gap: 8px; }
+.tl-dot { width: 72px; height: 72px; border-radius: 36px; background: #0B4A44; display: flex; align-items: center; justify-content: center; align-self: flex-end; }
+.tl-dot x-icon { width: 34px; height: 34px; color: #FFFFFF; }
+.tl-year { font-family: 'Cairo', Tahoma, sans-serif; font-size: 44px; font-weight: 900; color: #9A6620; line-height: 1.15; margin-top: 8px; }
+.tl-h { font-family: 'Cairo', Tahoma, sans-serif; font-size: 30px; font-weight: 800; color: #0B4A44; line-height: 1.3; margin: 0; }
+.tl-p { font-size: 26px; line-height: 1.5; color: #4A5B58; }
+.tl-note { margin-top: 44px; font-size: 30px; color: #5B4416; background: #F8F0E1; border-radius: 18px; padding: 16px 26px; line-height: 1.5; }
+
+/* timeline 2012-2026 */
+.tl2, .tl2 .frow { gap: 24px; }
+.tl2-item { background: #F1F8F6; border-radius: 22px; padding: 26px 28px; }
+.tl2-item.now { background: #0B4A44; }
+.tl2-year { font-family: 'Cairo', Tahoma, sans-serif; font-size: 38px; font-weight: 900; color: #9A6620; line-height: 1.2; margin: 0 0 8px; }
+.tl2-p { font-size: 27px; line-height: 1.5; color: #3A4B48; }
+.tl2-item.now .tl2-year { color: #E0B86A; }
+.tl2-item.now .tl2-p { color: #FFFFFF; }
+
+/* insight (dark statement) */
+.eyebrow.ins-eye { color: #E0B86A; }
+.ins-title { font-family: 'Cairo', Tahoma, sans-serif; font-size: 62px; font-weight: 900; color: #FFFFFF; line-height: 1.35; margin: 6px 0 40px; }
+.ins-grid { gap: 32px; }
+.ins-card { background: #145952; border-radius: 24px; padding: 36px 40px; border: 2px solid #23706A; }
+.ins-card.gold { background: #3A4F33; border-color: #7D6A35; }
+.ins-k { font-family: 'Cairo', Tahoma, sans-serif; font-size: 37px; font-weight: 800; color: #E0B86A; margin: 0 0 10px; }
+.ins-v { font-size: 32px; line-height: 1.55; color: #E6F3EF; }
+.ins-foot { margin-top: 40px; font-size: 32px; color: #BFE3D8; line-height: 1.5; }
+
+/* machine learning flows */
+.flow { display: flex; flex-direction: row-reverse; align-items: center; gap: 16px; margin: 0 0 22px; }
+.flow-lab { width: 230px; flex: none; font-family: 'Cairo', Tahoma, sans-serif; font-size: 30px; font-weight: 800; color: #9A6620; line-height: 1.3; }
+.fbox { flex: none; background: #F1F8F6; border-radius: 18px; padding: 18px 22px; font-size: 27px; font-weight: 700; color: #0B4A44; text-align: center; line-height: 1.35; }
+.fbox.dark { background: #0B4A44; color: #FFFFFF; }
+.fbox.gold { background: #F4E6CC; color: #6E4914; }
+.fplus { flex: none; font-family: 'Cairo', Tahoma, sans-serif; font-size: 40px; font-weight: 900; color: #9A6620; }
+.farrow { width: 64px; height: 32px; background: #B07A33; flex: none; }
+.ml-bottom { margin-top: 12px; gap: 28px; }
+
+/* tokens */
+.tok-card { padding: 30px 40px; margin-bottom: 26px; }
+.tok-sent { font-family: 'Cairo', Tahoma, sans-serif; font-size: 44px; font-weight: 700; color: #0B4A44; }
+.tok-row { display: flex; gap: 12px; margin: 16px 0 0; }
+.tok { font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 32px; padding: 8px 18px; border-radius: 14px; }
+.tok.t1 { background: #D9F1EA; color: #0B4A44; }
+.tok.t2 { background: #F4E6CC; color: #6E4914; }
+.tok.t3 { background: #E4ECF8; color: #25407A; }
+.tok.id { background: #F4F8F7; color: #3A4B48; border: 2px solid #D5EAE3; font-size: 28px; }
+.tok-facts .card { padding: 22px 24px; }
+
+/* vectors */
+.vec-text { flex: 1; }
+.vec-text .lead { font-size: 30px; }
+.vec-eq { font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 34px; font-weight: 600; color: #0B4A44; background: #F4F8F7; border: 2px solid #D5EAE3; border-radius: 16px; padding: 12px 22px; align-self: flex-end; }
+.vmap { position: relative; width: 720px; height: 600px; flex: none; }
+.vmap-svg { position: absolute; left: 0; top: 0; width: 720px; height: 600px; }
+.vl { position: absolute; width: 150px; font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 28px; color: #12403B; direction: ltr; text-align: left; }
+
+/* parameters */
+.par-loop { gap: 14px; align-items: stretch; margin-bottom: 26px; }
+.farrow.par-arrow { align-self: center; }
+.par-step { flex: 1; padding: 22px 24px; }
+.card .par-n { font-family: 'Cairo', Tahoma, sans-serif; font-size: 28px; font-weight: 900; color: #FFFFFF; background: #B07A33; width: 50px; height: 50px; border-radius: 25px; text-align: center; line-height: 50px; margin: 0 0 10px auto; }
+.par-facts .big { font-size: 64px; }
+.par-analogy { margin-top: 22px; color: #5B4416; }
+
+/* child vs AI table */
+.cmp { font-size: 29px; line-height: 1.4; color: #2C3E3B; width: 1664px; }
+.cmp th, .cmp td { text-align: right; padding: 14px 24px; }
+.cmp-head { background: #0B4A44; }
+.cmp th { color: #FFFFFF; font-weight: 800; }
+.cmp td.cv-k { color: #8A5D20; }
+.cv-banner { margin-top: 28px; padding: 24px 30px; }
+.cv-bt { font-family: 'Cairo', Tahoma, sans-serif; font-size: 34px; font-weight: 800; color: #FFFFFF; line-height: 1.4; }
+
+/* tutor vs crutch & prompt compare */
+.tc-grid { gap: 32px; }
+.tc-grid .card { padding: 34px 38px; }
+.tc-head { display: flex; flex-direction: row-reverse; align-items: center; gap: 18px; margin-bottom: 12px; }
+.tc-head .ico { margin: 0; flex: none; }
+.card .tc-head h3 { margin: 0; flex: 1; }
+.blist.tc-list { gap: 14px; }
+.blist.tc-list .bl-t { font-size: 31px; }
+.tc-quote { margin-top: 38px; font-family: 'Cairo', Tahoma, sans-serif; font-size: 34px; font-weight: 700; color: #0B4A44; text-align: center; line-height: 1.5; }
+.pc-grid { gap: 32px; }
+.pc-grid .card { padding: 34px 38px; }
+.pc-grid .prompt { font-size: 28px; margin: 6px 0 0; }
+.card .pc-res { margin-top: 16px; font-weight: 700; }
+.pc-tip { margin-top: 38px; }
+
+/* evidence */
+.ev-grid, .ev-grid .frow { gap: 24px; }
+.card.ev { padding: 22px 30px; }
+.ev .big { font-size: 56px; margin: 0 0 4px; }
+.card.ev h3 { font-size: 28px; margin: 0 0 6px; }
+.card.ev .cp { font-size: 25px; line-height: 1.5; }
+.ev-src { margin-top: 14px; }
+
+/* dangers */
+.dg-grid .card { padding: 34px 36px; }
+.dg-grid .cp { font-size: 30px; }
+.dg-rule { margin-top: 36px; padding: 26px 34px; }
+.dg-rt { font-family: 'Cairo', Tahoma, sans-serif; font-size: 34px; font-weight: 800; color: #6E4914; line-height: 1.4; }
+
+/* what how why */
+.whw .card { display: flex; flex-direction: column; }
+.whw-k { font-family: 'Cairo', Tahoma, sans-serif; font-size: 46px; font-weight: 900; color: #0B4A44; margin: 0 0 14px; }
+.whw .card { padding: 34px 34px; }
+.whw .prompt { flex: 1; font-size: 28px; }
+.whw-r { margin-top: 18px; font-size: 31px; font-weight: 700; color: #0F7F6C; }
+.whw-foot { margin-top: 40px; }
+
+/* prompt formula */
+.grid5 { gap: 20px; }
+.pf { background: #F1F8F6; border-radius: 22px; padding: 28px 26px; }
+.pf-n { width: 50px; height: 50px; border-radius: 25px; background: #0B4A44; color: #FFFFFF; font-family: 'Cairo', Tahoma, sans-serif; font-size: 28px; font-weight: 900; text-align: center; line-height: 50px; margin: 0 0 10px auto; }
+.pf-h { font-family: 'Cairo', Tahoma, sans-serif; font-size: 35px; font-weight: 800; color: #0B4A44; margin: 0; line-height: 1.3; }
+.pf-en { font-size: 26px; color: #8A5D20; font-weight: 700; margin: 0 0 8px; }
+.pf-ex { font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 26px; color: #12403B; line-height: 1.45; }
+.pf-lab { margin-top: 36px; margin-bottom: 14px; font-weight: 700; }
+.pf-all { font-size: 28px; padding: 26px 30px; }
+
+/* learning modes */
+.lm-grid .card { padding: 36px 36px; }
+.lm-grid .cp { font-size: 30px; }
+.card .lm-name { font-size: 34px; margin: 0 0 12px; }
+.lm-tip { margin-top: 42px; }
+
+/* inputs / outputs, fun, future */
+.io-lab { font-family: 'Cairo', Tahoma, sans-serif; font-size: 30px; font-weight: 800; color: #8A5D20; margin: 0 0 12px; }
+.io-grid { margin-bottom: 20px; }
+.card.io { padding: 24px 28px; }
+.io-h { display: flex; flex-direction: row-reverse; align-items: center; gap: 16px; margin-bottom: 10px; }
+.io-h .ico { margin: 0; width: 64px; height: 64px; border-radius: 32px; flex: none; }
+.io-h .ico x-icon { width: 32px; height: 32px; }
+.card .io-h h3 { margin: 0; font-size: 32px; flex: 1; }
+.fun-grid, .fun-grid .frow { gap: 28px; }
+.fun-grid .card { padding: 32px 34px; }
+.fut-grid, .fut-grid .frow { gap: 28px; }
+.fut-grid .card { padding: 32px 34px; }
+
+/* connotation */
+.con-row { gap: 48px; }
+.con-left { width: 900px; }
+.con-right { flex: 1; }
+.con-scale { display: flex; flex-direction: row-reverse; gap: 20px; margin-bottom: 26px; }
+.con-w { flex: 1; border-radius: 22px; padding: 28px 22px; }
+.con-w.pos { background: #E8F6EE; }
+.con-w.neu { background: #EEF2F2; }
+.con-w.neg { background: #FBEDEB; }
+.con-word { font-family: 'Cairo', Tahoma, sans-serif; font-size: 66px; font-weight: 900; color: #0B4A44; margin: 0 0 4px; text-align: center; }
+.con-tag { font-size: 29px; font-weight: 700; color: #3A4B48; text-align: center; }
+.con-lab { font-weight: 700; margin-bottom: 10px; }
+.con-right .prompt { font-size: 28px; padding: 28px 30px; }
+.con-left .txt { margin-bottom: 18px; }
+
+/* tools */
+.tool-grid, .tool-grid .frow { gap: 28px; }
+.tool-grid .card { padding: 34px 34px; }
+.tool-top { display: flex; flex-direction: row-reverse; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
+.card .tool-name { font-size: 38px; margin: 0; }
+.badge { font-size: 24px; font-weight: 700; padding: 4px 14px; border-radius: 999px; flex: none; }
+.badge.free { background: #DCF4E6; color: #13703D; }
+.badge.open { background: #F4E6CC; color: #6E4914; }
+.badge.fm { background: #E9ECF5; color: #3D4870; }
+.trow-grid { gap: 18px; }
+.trow-grid .frow { gap: 26px; }
+.trow { background: #F4F8F7; border-radius: 18px; padding: 18px 26px; }
+.trow-top { display: flex; flex-direction: row-reverse; align-items: center; justify-content: space-between; gap: 12px; }
+.trow-name { font-family: 'Cairo', Tahoma, sans-serif; font-size: 32px; font-weight: 800; color: #0B4A44; line-height: 1.3; }
+.trow-d { font-size: 27px; color: #3A4B48; line-height: 1.45; margin-top: 4px; }
+.why-row { display: flex; flex-direction: row-reverse; gap: 16px; margin-bottom: 32px; }
+.why-row .pill { font-size: 27px; padding: 8px 24px; }
+.oss-grid, .oss-grid .frow { gap: 22px; }
+.card.oss { padding: 30px 28px; }
+.card .oss-n { font-size: 34px; }
+
+/* vibe coding */
+.vs-row { gap: 12px; align-items: stretch; }
+.card.vs { flex: 1; padding: 20px 20px; }
+.card.vs h3 { font-size: 30px; }
+.farrow.vs-arrow { width: 52px; height: 28px; align-self: center; }
+.vs-bottom { margin-top: 26px; gap: 24px; }
+.vs-prompt { flex: 1.4; }
+.vs-ideas { flex: 1; }
+
+/* tarteel */
+.tt-row { gap: 24px; align-items: stretch; }
+.farrow.tt-arrow { width: 80px; height: 40px; align-self: center; }
+.blist.tt-list .bl-t { font-size: 31px; }
+.tt-row .card { padding: 36px 40px; }
+.tt-row .card h3 { font-size: 38px; margin: 0 0 16px; }
+
+/* EchoRead */
+.er-row { gap: 40px; }
+.er-feats { flex: 1; gap: 16px; }
+.feat { display: flex; flex-direction: row-reverse; align-items: center; gap: 16px; }
+.feat > div { flex: 1; }
+.ico.feat-ico { width: 60px; height: 60px; border-radius: 30px; margin: 0; flex: none; }
+.ico.feat-ico x-icon { width: 30px; height: 30px; }
+.feat-h { font-family: 'Cairo', Tahoma, sans-serif; font-size: 30px; font-weight: 800; color: #0B4A44; margin: 0; line-height: 1.3; }
+.feat-p { font-size: 25px; color: #4A5B58; line-height: 1.4; }
+.er-shot { display: flex; flex-direction: column; gap: 14px; }
+.er-img { width: 968px; height: 545px; object-fit: contain; border-radius: 24px; border: 2px solid #D5EAE3; background: #F4F8F7; }
+.er-legend { display: flex; flex-direction: row-reverse; gap: 12px; }
+.lg { font-size: 24px; font-weight: 700; padding: 6px 16px; border-radius: 12px; }
+.lg.ok { background: #DCF4E6; color: #13703D; }
+.lg.cl { background: #FFEFCC; color: #7A4C06; }
+.lg.bd { background: #FDE3E3; color: #9A2F24; }
+.lg.sk { background: #FDEBE1; color: #8A3008; }
+
+/* how it works */
+.hw-row { gap: 12px; align-items: stretch; }
+.card.hw { flex: 1; padding: 22px 24px; }
+.farrow.hw-arrow { width: 52px; height: 28px; align-self: center; }
+.hw-bottom { margin-top: 26px; gap: 24px; }
+
+/* demo */
+.demo-row { gap: 36px; align-items: flex-start; }
+.demo-steps { flex: 1; gap: 14px; }
+.dstep { display: flex; flex-direction: row-reverse; align-items: center; gap: 18px; background: #F1F8F6; border-radius: 18px; padding: 14px 20px; }
+.dnum { width: 52px; height: 52px; border-radius: 26px; background: #B07A33; color: #FFFFFF; font-family: 'Cairo', Tahoma, sans-serif; font-size: 28px; font-weight: 900; text-align: center; line-height: 52px; flex: none; }
+.dtxt { flex: 1; font-size: 28px; font-weight: 700; color: #0B4A44; line-height: 1.35; }
+.demo-chal { margin-top: 6px; }
+.demo-phone { width: 300px; height: 585px; object-fit: contain; border-radius: 30px; border: 8px solid #0B4A44; background: #FFFFFF; flex: none; }
+.demo-qr { width: 450px; align-items: center; gap: 10px; }
+.qr-img { width: 300px; height: 300px; border-radius: 18px; }
+.qr-cap { font-family: 'Cairo', Tahoma, sans-serif; font-size: 30px; font-weight: 800; color: #0B4A44; text-align: center; line-height: 1.35; }
+.qr-url { font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 28px; color: #8A5D20; text-align: center; }
+
+/* daily plan */
+.dp-grid { gap: 24px; }
+.card.dp { padding: 32px 32px; }
+.dp-grid .cp { font-size: 30px; }
+.dp-min { font-family: 'Cairo', Tahoma, sans-serif; font-size: 80px; font-weight: 900; color: #0B4A44; line-height: 1.05; margin: 0 0 10px; }
+.dp-u { color: #8A5D20; }
+.dp-motto { margin-top: 38px; padding: 30px 36px; }
+.dp-mt { font-family: 'Cairo', Tahoma, sans-serif; font-size: 36px; font-weight: 800; color: #FFFFFF; line-height: 1.45; }
+
+/* homework */
+.hwk-row { gap: 36px; align-items: center; }
+.hw-list { flex: 1; gap: 18px; }
+.hw-item { display: flex; flex-direction: row-reverse; align-items: center; gap: 20px; background: #F4F8F7; border-radius: 18px; padding: 20px 26px; }
+.hw-n { width: 52px; height: 52px; border-radius: 26px; background: #0B4A44; color: #FFFFFF; font-family: 'Cairo', Tahoma, sans-serif; font-size: 28px; font-weight: 900; text-align: center; line-height: 52px; flex: none; }
+.hw-t { flex: 1; font-size: 31px; line-height: 1.45; color: #2C3E3B; }
+.hw-side { width: 500px; flex: none; padding: 36px 36px; }
+.hw-side .cp { font-size: 30px; }
+
+/* thanks */
+.th-logo { position: absolute; left: 1492px; top: 104px; width: 300px; height: 193px; object-fit: contain; }
+.th-logo2 { position: absolute; left: 128px; top: 100px; width: 150px; height: 165px; object-fit: contain; }
+.th-block { position: absolute; left: 860px; top: 310px; width: 932px; }
+.th-title { font-family: 'Cairo', Tahoma, sans-serif; font-size: 110px; font-weight: 900; color: #0B4A44; line-height: 1.15; margin: 0 0 10px; }
+.th-sub { font-size: 34px; color: #4A5B58; line-height: 1.5; margin: 0 0 26px; }
+.th-name { font-family: 'Cairo', Tahoma, sans-serif; font-size: 40px; font-weight: 800; color: #0F7F6C; margin: 0 0 4px; line-height: 1.3; }
+.th-phone { font-size: 32px; color: #5B6B68; text-align: right; }
+.th-qrs { position: absolute; left: 128px; top: 300px; width: 660px; display: flex; flex-direction: row-reverse; gap: 40px; }
+.th-qr { width: 310px; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.th-qr-img { width: 270px; height: 270px; border-radius: 16px; }
+.th-qr-cap { font-size: 26px; font-weight: 700; color: #0B4A44; text-align: center; line-height: 1.4; }
+
+/* ===================== v2 (9 Dec) ===================== */
+/* links keep their own colour through inline spans */
+a { text-decoration: none; }
+
+/* "take the deck with you" box: cover + thanks */
+.cover-pdf, .th2-pdf { position: absolute; left: 128px; width: 380px; display: flex; flex-direction: column; align-items: center; gap: 10px; background: #FFFFFF; border: 2px solid #D5EAE3; border-radius: 28px; padding: 26px 24px; box-shadow: 0 12px 40px rgba(11,74,68,.10); }
+.cover-pdf { top: 330px; }
+.th2-pdf { top: 310px; }
+.pdf-h { font-family: 'Cairo', Tahoma, sans-serif; font-size: 34px; font-weight: 800; color: #0B4A44; line-height: 1.25; text-align: center; margin: 0; }
+.pdf-p { font-size: 24px; color: #5B6B68; text-align: center; line-height: 1.4; }
+.pdf-qr { width: 210px; height: 210px; }
+.pdf-btn { font-size: 26px; font-weight: 800; padding: 10px 28px; border-radius: 999px; background: #0B4A44; color: #FFFFFF; text-align: center; line-height: 1.3; }
+
+/* learning vs acquisition */
+.lva-grid { gap: 32px; }
+.lva-grid .card { padding: 32px 38px; }
+.lva-def { margin-top: 30px; font-size: 28px; line-height: 1.55; color: #12403B; background: #F8F0E1; border-radius: 18px; padding: 20px 30px; font-style: italic; }
+
+/* the child and the word water */
+.cw-row { gap: 14px; align-items: stretch; }
+.card.cw { flex: 1; padding: 26px 28px; }
+.cw-k { font-size: 24px; font-weight: 700; color: #8A5D20; margin: 0 0 8px; }
+.card.cw .cp { font-size: 27px; }
+.cw-q { margin-top: 12px; font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 26px; color: #12403B; background: #FFFFFF; border-radius: 12px; padding: 10px 16px; line-height: 1.4; }
+.farrow.cw-arrow { width: 56px; height: 28px; align-self: center; }
+.cw-foot { margin-top: 28px; padding: 24px 32px; }
+.cw-ft { font-family: 'Cairo', Tahoma, sans-serif; font-size: 31px; font-weight: 800; color: #6E4914; line-height: 1.5; }
+
+/* connotation: definition + FIRE */
+.cn-row { gap: 44px; align-items: center; }
+.cn-text { flex: 1; gap: 18px; }
+.cn-def { font-size: 27px; line-height: 1.55; color: #12403B; background: #F4F8F7; border: 2px solid #D5EAE3; border-radius: 18px; padding: 20px 26px; font-style: italic; }
+.cn-demo { width: 860px; flex: none; display: flex; flex-direction: column; gap: 18px; }
+.cn-path { display: flex; flex-direction: row-reverse; align-items: center; gap: 16px; border-radius: 22px; padding: 18px 24px; }
+.cn-path.slow { background: #FBEDEB; }
+.cn-path.fast { background: #E8F6EE; }
+.cn-word { font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 40px; font-weight: 600; color: #0B4A44; background: #FFFFFF; border-radius: 14px; padding: 8px 18px; flex: none; }
+.cn-mid { font-family: 'Cairo', Tahoma, sans-serif; font-size: 36px; font-weight: 800; color: #9A2F24; background: #FFFFFF; border-radius: 14px; padding: 6px 20px; flex: none; }
+.cn-img { width: 84px; height: 84px; flex: none; }
+.cn-lab { flex: 1; font-size: 26px; font-weight: 700; line-height: 1.4; }
+.cn-path.slow .cn-lab { color: #9A2F24; }
+.cn-path.fast .cn-lab { color: #1E7D45; }
+.farrow.cn-arrow { width: 52px; height: 26px; }
+.cn-banner { margin-top: 30px; padding: 22px 30px; }
+
+/* inputs and outputs (concept) */
+.io2 { display: flex; flex-direction: row-reverse; align-items: stretch; gap: 22px; margin-bottom: 22px; }
+.io2-lab { width: 340px; flex: none; background: #0B4A44; border-radius: 22px; padding: 20px 24px; display: flex; flex-direction: column; justify-content: center; gap: 4px; }
+.io2-lab.out { background: #9A6620; }
+.io2-k { font-family: 'Cairo', Tahoma, sans-serif; font-size: 32px; font-weight: 800; color: #FFFFFF; line-height: 1.3; }
+.io2-f { font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 21px; color: #CFE9E1; }
+.io2-lab.out .io2-f { color: #F8E7C6; }
+.io2-d { font-size: 23px; color: #E6F3EF; line-height: 1.35; }
+.card.io2c { flex: 1; padding: 22px 26px; display: flex; flex-direction: column; justify-content: center; }
+.io2-en { font-size: 24px; color: #8A5D20; font-weight: 700; }
+.io2-banner { margin-top: 6px; padding: 20px 30px; }
+
+/* adults can acquire too */
+.am-lead { margin-bottom: 26px; }
+.am-grid { gap: 32px; }
+.card.am { padding: 32px 38px; display: flex; flex-direction: column; }
+.am-n { width: 56px; height: 56px; border-radius: 28px; background: #0B4A44; color: #FFFFFF; font-family: 'Cairo', Tahoma, sans-serif; font-size: 30px; font-weight: 900; text-align: center; line-height: 56px; flex: none; }
+.am-n.gold { background: #B07A33; }
+.card.am .cp { font-size: 29px; }
+.am-tag { align-self: flex-end; margin-top: 16px; font-size: 25px; font-weight: 800; padding: 8px 18px; border-radius: 999px; background: #E0B86A; color: #3E2A08; }
+.am-foot { margin-top: 30px; padding: 24px 32px; }
+
+/* evidence, simplified */
+.ev2 { gap: 32px; }
+.ev2 .card { padding: 26px 30px; display: flex; flex-direction: column; gap: 14px; }
+.ev2 .tc-head { margin-bottom: 2px; }
+.ev2 .tc-head h3 { font-size: 33px; }
+.st { display: flex; flex-direction: row-reverse; align-items: center; gap: 20px; background: #FFFFFF; border-radius: 18px; padding: 16px 20px; }
+.st > div { flex: 1; }
+.st-big { font-family: 'Cairo', Tahoma, sans-serif; font-size: 52px; font-weight: 900; line-height: 1.05; width: 190px; flex: none; text-align: center; }
+.card.good .st-big { color: #1E7D45; }
+.card.bad .st-big { color: #B03A2E; }
+.st-t { font-size: 25px; line-height: 1.45; color: #2C3E3B; }
+.st-src { font-size: 21px; color: #6B7A77; margin-top: 4px; line-height: 1.35; }
+.ev2-banner { margin-top: 24px; padding: 20px 30px; }
+
+/* prompt formula + ready prompt */
+.pf-lead { margin-bottom: 26px; }
+.pf-why { font-size: 24px; color: #0F7F6C; font-weight: 700; margin-top: 10px; line-height: 1.4; }
+.pf-next { margin-top: 28px; }
+.pr-grid { gap: 32px; }
+.pr-col { display: flex; flex-direction: column; gap: 12px; }
+.pr-lab { font-family: 'Cairo', Tahoma, sans-serif; font-size: 28px; font-weight: 800; color: #8A5D20; }
+.pr-grid .prompt { flex: 1; font-size: 25px; }
+.prompt.ar { direction: rtl; text-align: right; font-family: 'Tajawal', Tahoma, sans-serif; font-size: 29px; line-height: 1.6; }
+.pr-tips { display: flex; flex-direction: row-reverse; gap: 16px; margin-top: 26px; }
+.pr-tip { flex: 1; background: #F8F0E1; border-radius: 16px; padding: 14px 20px; font-size: 25px; font-weight: 700; color: #6E4914; line-height: 1.4; }
+
+/* learning modes v2 */
+.lm2 .card { padding: 26px 30px; display: flex; flex-direction: column; gap: 6px; }
+.lm2 .tool-top .ico { margin: 0; width: 60px; height: 60px; border-radius: 30px; flex: none; }
+.lm2 .tool-top .ico x-icon { width: 30px; height: 30px; }
+.lm2-k { font-size: 23px; font-weight: 800; color: #8A5D20; margin-top: 6px; }
+.lm2-how { font-size: 25px; line-height: 1.45; color: #12403B; background: #F4F8F7; border-radius: 12px; padding: 10px 14px; }
+.lm2 .cp { font-size: 26px; }
+.lm2-fall { margin-top: 18px; font-size: 26px; }
+
+/* live demo of learning modes */
+.ml2-row { gap: 36px; align-items: flex-start; }
+.ml2-steps { flex: 1; gap: 14px; }
+.ml2-prompts { width: 940px; flex: none; gap: 8px; }
+.ml2-lab { font-family: 'Cairo', Tahoma, sans-serif; font-size: 26px; font-weight: 800; color: #8A5D20; }
+.ml2-prompts .prompt { font-size: 24px; padding: 16px 22px; margin-bottom: 6px; }
+
+/* Off Grid */
+.og-row { gap: 40px; align-items: stretch; }
+.og-what { flex: 1; padding: 32px 36px; }
+.og-how { width: 820px; flex: none; gap: 12px; }
+.og-links { display: flex; flex-direction: row-reverse; gap: 14px; margin-top: 22px; }
+.lpill { font-size: 25px; font-weight: 800; padding: 8px 24px; border-radius: 999px; background: #0B4A44; color: #FFFFFF; flex: none; }
+.og-warn { margin-top: 26px; padding: 20px 30px; }
+
+/* thanks v2 */
+.th2-block { position: absolute; left: 600px; top: 300px; width: 1192px; display: flex; flex-direction: column; }
+.th2-title { font-family: 'Cairo', Tahoma, sans-serif; font-size: 92px; font-weight: 900; color: #0B4A44; line-height: 1.1; margin: 0; }
+.th2-sub { font-size: 32px; color: #4A5B58; line-height: 1.4; margin: 4px 0 18px; }
+.th2-prof { display: flex; flex-direction: row-reverse; align-items: center; gap: 22px; margin-bottom: 18px; }
+.th2-badge { width: 160px; height: 160px; flex: none; object-fit: contain; }
+.th2-prof > div { flex: 1; }
+.th2-name { font-family: 'Cairo', Tahoma, sans-serif; font-size: 42px; font-weight: 800; color: #0F7F6C; line-height: 1.3; margin: 0; }
+.th2-role { font-size: 26px; color: #5B6B68; line-height: 1.4; }
+.cprow { display: flex; flex-direction: row-reverse; gap: 14px; margin-bottom: 12px; }
+.cpill { display: flex; flex-direction: row-reverse; align-items: center; gap: 12px; background: #F1F8F6; border: 2px solid #D5EAE3; border-radius: 999px; padding: 8px 22px 8px 18px; flex: none; }
+.cpill img { width: 34px; height: 34px; flex: none; }
+.cpill p { font-size: 26px; font-weight: 700; color: #0B4A44; line-height: 1.3; }
+.og-how .og-warn { margin-top: 6px; padding: 18px 24px; }
+.og-wt { font-family: 'Cairo', Tahoma, sans-serif; font-size: 27px; font-weight: 800; color: #6E4914; line-height: 1.45; }
+
+@font-face { font-family: 'XIcons'; src: url('deck-assets/icons.woff2') format('woff2'); font-display: block; }
+html, body { height: 100%; margin: 0; background: #0b2123; overflow: hidden; }
+#stage { position: absolute; left: 50%; top: 50%; width: 1920px; height: 1080px; transform-origin: center center; }
+#stage > section { position: absolute !important; inset: 0; width: 1920px !important; height: 1080px !important; overflow: hidden !important; box-sizing: border-box !important; isolation: isolate; }
+#stage > section:not(.active) { display: none !important; }
+#stage > section.active { animation: deckfade .35s ease; }
+@keyframes deckfade { from { opacity: 0 } to { opacity: 1 } }
+x-icon { container-type: size; }
+.xi { display: block; font-family: 'XIcons'; font-size: 100cqh; line-height: 1; text-align: center; font-style: normal; font-weight: normal; }
+x-shape[kind="arrow-left"] { clip-path: polygon(0 50%, 45% 0, 45% 27%, 100% 27%, 100% 73%, 45% 73%, 45% 100%); }
+x-shape[kind="arrow-right"] { clip-path: polygon(100% 50%, 55% 0, 55% 27%, 0 27%, 0 73%, 55% 73%, 55% 100%); }
+#stage a { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+#bar { position: fixed; left: 0; bottom: 0; height: 4px; background: #d19a35; transition: width .3s; z-index: 5; }
+#ui { position: fixed; left: 14px; bottom: 12px; display: flex; gap: 8px; align-items: center; z-index: 6; opacity: .2; transition: opacity .2s; font: 15px 'Cairo', Tahoma, sans-serif; color: #dcefee; direction: ltr; }
+#ui:hover, body.touch #ui { opacity: .95; }
+#ui button { background: #0e5e63; color: #fff; border: 1px solid #13747a; border-radius: 8px; padding: 5px 12px; font: inherit; cursor: pointer; min-width: 38px; }
+#count { min-width: 64px; text-align: center; }
+body.hide-ui #ui, body.hide-ui #bar { display: none; }
+@media print {
+  @page { size: 1920px 1080px; margin: 0; }
+  html, body { height: auto; overflow: visible; background: none; }
+  #stage { position: static; transform: none !important; width: auto; height: auto; }
+  #stage > section { position: relative !important; display: block !important; break-after: page; animation: none !important; }
+  .fragment { opacity: 1 !important; transform: none !important; }
+  #ui, #bar { display: none !important; }
+}
+</style></head><body><div id="stage"><section id="cover" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves-full" src="deck-assets/waves_full.png" alt="">
+<img class="cover-logo" src="deck-assets/logo_aafaq.png" alt="شعار جمعية آفاق للمبادرات المجتمعية">
+<img class="cover-logo2" src="deck-assets/logo_mustaqbal2.png" alt="شعار آفاق المستقبل">
+<div class="cover-block">
+<p class="pill cover-pill rise" style="--i:0">‫ورشة عمل تدريبية · مجانية · عن بُعد عبر Zoom‬</p>
+<h1 class="cover-title rise" style="--i:1">‫كيف تطوّر لغتك الإنجليزية<br>باستخدام <span class="hl-gold">الذكاء الاصطناعي</span>؟‬</h1>
+<p class="cover-sub rise" style="--i:2">‫من فهم اكتساب اللغة والذكاء الاصطناعي، إلى أدوات مجانية تبدأ بها من اليوم‬</p>
+<p class="cover-by rise" style="--i:3">‫إعداد وتقديم: أ. محمد نجيب الهاشم‬</p>
+<p class="cover-meta rise" style="--i:4">‫جمعية آفاق للمبادرات المجتمعية · الأربعاء 9 ديسمبر 2026م · 7–9 مساءً‬</p>
+</div>
+<div class="cover-pdf rise" style="--i:5">
+<p class="pdf-h">‫خذ العرض معك‬</p>
+<p class="pdf-p">‫امسح الرمز لتحميله PDF على جوالك‬</p>
+<img class="pdf-qr" src="deck-assets/qr_deck_pdf.png" alt="رمز QR لتحميل العرض بصيغة PDF">
+<p class="pdf-btn">‫<a target="_blank" rel="noopener" href="https://mohdlive.github.io/EchoRead/deck.pdf"><span style="color:#FFFFFF"><b>⬇ تحميل PDF</b></span></a>‬</p>
+</div>
+
+</section>
+
+<section id="outline" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves" src="deck-assets/waves_slim.png" alt="">
+<p class="eyebrow">‫خريطة الورشة‬</p>
+<h2 class="title">‫محاور الورشة‬</h2>
+<div class="stage"><div class="sp-a"></div><div class="stage-in">
+<div class="mgrid ol-grid">
+<div class="frow">
+<div class="ol-item rise" style="--i:0"><p class="ol-num">01</p><div><h3 class="ol-h">‫كيف نكتسب اللغة؟‬</h3><p class="ol-d">‫الاكتساب والدلالة الضمنية‬</p></div></div>
+<div class="ol-item rise" style="--i:1"><p class="ol-num">02</p><div><h3 class="ol-h">‫ما هو الذكاء الاصطناعي؟‬</h3><p class="ol-d">‫وكيف وصل إلى أيدينا‬</p></div></div>
+<div class="ol-item rise" style="--i:2"><p class="ol-num">03</p><div><h3 class="ol-h">‫كيف تتعلّم الآلة اللغة؟‬</h3><p class="ol-d">Token · Vector · Parameter</p></div></div>
+</div>
+<div class="frow">
+<div class="ol-item rise" style="--i:3"><p class="ol-num">04</p><div><h3 class="ol-h">‫مفيد أم ضار؟‬</h3><p class="ol-d">‫ماذا وجد الباحثون‬</p></div></div>
+<div class="ol-item rise" style="--i:4"><p class="ol-num">05</p><div><h3 class="ol-h">‫فن السؤال‬</h3><p class="ol-d">‫أوامر تجعله يعلّمك‬</p></div></div>
+<div class="ol-item rise" style="--i:5"><p class="ol-num">06</p><div><h3 class="ol-h">‫الذكاء الاصطناعي والاكتساب‬</h3><p class="ol-d">‫لكل مهارة أداة‬</p></div></div>
+</div>
+<div class="frow">
+<div class="ol-item rise" style="--i:6"><p class="ol-num">07</p><div><h3 class="ol-h">‫أفضل الأدوات‬</h3><p class="ol-d">‫مجانية ومفتوحة المصدر، وبلا إنترنت‬</p></div></div>
+<div class="ol-item rise" style="--i:7"><p class="ol-num">08</p><div><h3 class="ol-h">‫اصنع أداتك بنفسك‬</h3><p class="ol-d">‫تطبيق EchoRead · تجربة حيّة‬</p></div></div>
+<div class="ol-item rise" style="--i:8"><p class="ol-num">09</p><div><h3 class="ol-h">‫خطتك اليومية‬</h3><p class="ol-d">‫والواجب‬</p></div></div>
+</div>
+</div>
+</div><div class="sp-b"></div></div>
+<div class="pg"></div>
+
+</section>
+
+<section id="warmup" class="tint" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves" src="deck-assets/waves_slim.png" alt="">
+<p class="eyebrow">‫قبل أن نبدأ‬</p>
+<h2 class="title">‫سؤال للتفكير‬</h2>
+<div class="stage"><div class="sp-a"></div><div class="stage-in">
+<div class="warm-card rise" style="--i:0">
+<p class="warm-big">‫تخيّل معلّمًا خاصًا يتقن كل لغات العالم، متاحًا لك 24 ساعة، لا يملّ منك ولا يحكم عليك.‬</p>
+<p class="warm-ask">‫كيف ستستخدمه لتطوّر لغتك الإنجليزية؟‬</p>
+</div>
+<div class="warm-twist fragment">
+<div class="ico red"><x-icon name="Warning"><span class="xi">&#57609;</span></x-icon></div>
+<p class="warm-tw">‫لكن ماذا لو كان هذا المعلّم يخطئ أحيانًا وهو واثق تمامًا؟‬</p>
+</div>
+</div><div class="sp-b"></div></div>
+<div class="pg"></div>
+
+</section>
+
+<section id="s-acquire" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves-full" src="deck-assets/waves_full.png" alt="">
+<img class="div-emblem" src="deck-assets/emblem.png" alt="">
+<div class="div-wrap">
+<p class="div-num rise" style="--i:0">01</p>
+<h2 class="div-title rise" style="--i:1">‫كيف نكتسب اللغة؟‬</h2>
+<p class="div-sub rise" style="--i:2">‫قبل أن نتحدث عن الذكاء الاصطناعي، لنفهم الفرق بين تعلّم اللغة واكتسابها‬</p>
+</div>
+<div class="pg"></div>
+
+</section>
+
+<section id="learn-vs-acquire" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves" src="deck-assets/waves_slim.png" alt="">
+<p class="eyebrow ltr">Learning vs. Acquisition</p>
+<h2 class="title">‫ما الفرق بين تعلّم اللغة واكتسابها؟‬</h2>
+<div class="stage"><div class="sp-a"></div><div class="stage-in">
+<div class="grid2 lva-grid">
+<div class="card line rise" style="--i:0">
+<div class="tc-head"><div class="ico gold"><x-icon name="Book"><span class="xi">&#57373;</span></x-icon></div><h3>‫تعلّم اللغة · Learning‬</h3></div>
+<div class="blist tc-list">
+<div class="bl"><div class="bl-dot"></div><p class="bl-t">‫تحفظ الكلمات وقواعد النحو، كما تعوّدنا في المدرسة.‬</p></div>
+<div class="bl"><div class="bl-dot"></div><p class="bl-t">‫تترجم من العربية وإليها في كل خطوة.‬</p></div>
+<div class="bl"><div class="bl-dot"></div><p class="bl-t">‫تعرف القاعدة جيدًا، لكن يصعب عليك أن تتكلم.‬</p></div>
+</div>
+</div>
+<div class="card good rise" style="--i:1">
+<div class="tc-head"><div class="ico mint"><x-icon name="Users"><span class="xi">&#57606;</span></x-icon></div><h3>‫اكتساب اللغة · Acquisition‬</h3></div>
+<div class="blist tc-list">
+<div class="bl"><div class="bl-dot"></div><p class="bl-t">‫تأخذها بشكل طبيعي ودون أن تشعر، كما يكتسب الطفل لغته الأم.‬</p></div>
+<div class="bl"><div class="bl-dot"></div><p class="bl-t">‫تسمع الكلمة وتراها في مواقف حقيقية، فترتبط بمعناها مباشرة.‬</p></div>
+<div class="bl"><div class="bl-dot"></div><p class="bl-t">‫تفكّر بالإنجليزية وتتكلم بها دون ترجمة.‬</p></div>
+</div>
+</div>
+</div>
+<p class="lva-def en rise" style="--i:2">Language Acquisition is to acquire a language naturally and subconsciously, just like when a child acquires his/her first language.</p>
+</div><div class="sp-b"></div></div>
+<div class="pg"></div>
+
+</section>
+
+<section id="child-water" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves" src="deck-assets/waves_slim.png" alt="">
+<p class="eyebrow ltr">How does a child acquire a word?</p>
+<h2 class="title">‫كيف يكتسب الطفل كلمة water؟‬</h2>
+<div class="stage"><div class="sp-a"></div><div class="stage-in">
+<div class="row cw-row">
+<div class="card cw rise" style="--i:0"><p class="par-n">1</p><h3>‫يرى ويسمع‬</h3><p class="cw-k ltr">Observation &amp; Association</p><p class="cp">‫يرى أباه يمسك قارورة الماء، ويسمعه يقول:‬</p><p class="cw-q en">Water bottle</p></div>
+<x-shape kind="arrow-left" class="farrow cw-arrow"></x-shape>
+<div class="card cw rise" style="--i:1"><p class="par-n">2</p><h3>‫يتكرّر الموقف‬</h3><p class="cw-k ltr">Repetition</p><p class="cp">‫يسمع الكلمة نفسها في مواقف مختلفة:‬</p><p class="cw-q en">Drink your water · Oh no, the water spilled!</p></div>
+<x-shape kind="arrow-left" class="farrow cw-arrow"></x-shape>
+<div class="card cw rise" style="--i:2"><p class="par-n">3</p><h3>‫يفهم ويستخدم‬</h3><p class="cw-k ltr">Strengthening</p><p class="cp">‫يقولها بنفسه، ثم يتعلّم معاني قريبة منها:‬</p><p class="cw-q en">cold water · hot water · drinking water</p></div>
+</div>
+<div class="card sand cw-foot rise" style="--i:3"><p class="cw-ft">‫الطفل لم يحفظ ترجمة الكلمة، بل ربطها بصورة وتجربة وموقف. هذا الرابط بين الكلمة ومعناها هو ما نسمّيه: الدلالة الضمنية Connotation‬</p></div>
+</div><div class="sp-b"></div></div>
+<div class="pg"></div>
+
+</section>
+
+<section id="connotation" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves" src="deck-assets/waves_slim.png" alt="">
+<p class="eyebrow ltr">Connotation</p>
+<h2 class="title">‫ما هي الدلالة الضمنية؟‬</h2>
+<div class="stage"><div class="sp-a"></div><div class="stage-in">
+<div class="row cn-row">
+<div class="col cn-text">
+<p class="cn-def en rise" style="--i:0">Connotation refers to the multitude of experiences, emotions, associations, connections, memories, concepts, meaning, and images behind words.</p>
+<p class="txt rise" style="--i:1">‫اللغة مجموعة من الروابط: كل كلمة مرتبطة في ذهنك بصورة ومعنى وشعور وذكرى.‬</p>
+<p class="txt rise" style="--i:2">‫عندما تسمع كلمة FIRE فتتخيّل النار مباشرة دون أن تمرّ بالعربية، فقد اكتسبت الكلمة.‬</p>
+</div>
+<div class="cn-demo fade" style="--i:2">
+<div class="cn-path slow">
+<p class="cn-word en">FIRE</p>
+<x-shape kind="arrow-left" class="farrow cn-arrow"></x-shape>
+<p class="cn-mid">‫نار‬</p>
+<x-shape kind="arrow-left" class="farrow cn-arrow"></x-shape>
+<svg class="cn-img" width="84" height="84" viewBox="0 0 90 90" aria-label="صورة النار في الذهن"><path d="M45 4 C53 24 72 33 72 57 C72 74 59 86 45 86 C31 86 18 74 18 57 C18 40 31 33 34 18 C40 29 43 33 45 4 Z" fill="#E8833A"/><path d="M45 40 C49 51 59 55 59 67 C59 76 53 83 45 83 C37 83 31 76 31 67 C31 57 40 53 45 40 Z" fill="#F6C343"/></svg>
+<p class="cn-lab">‫بالترجمة: العربية وسيط بين الكلمة ومعناها‬</p>
+</div>
+<div class="cn-path fast">
+<p class="cn-word en">FIRE</p>
+<x-shape kind="arrow-left" class="farrow cn-arrow"></x-shape>
+<svg class="cn-img" width="84" height="84" viewBox="0 0 90 90" aria-label="صورة النار في الذهن"><path d="M45 4 C53 24 72 33 72 57 C72 74 59 86 45 86 C31 86 18 74 18 57 C18 40 31 33 34 18 C40 29 43 33 45 4 Z" fill="#E8833A"/><path d="M45 40 C49 51 59 55 59 67 C59 76 53 83 45 83 C37 83 31 76 31 67 C31 57 40 53 45 40 Z" fill="#F6C343"/></svg>
+<p class="cn-lab">‫بالاكتساب: من الكلمة إلى المعنى مباشرة‬</p>
+</div>
+</div>
+</div>
+<div class="card deep cn-banner rise" style="--i:3"><p class="cv-bt">‫الدلالة الضمنية هي سرّ اكتساب اللغة · Connotation is the secret of Language Acquisition‬</p></div>
+</div><div class="sp-b"></div></div>
+<div class="pg"></div>
+
+</section>
+
+<section id="io-concept" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves" src="deck-assets/waves_slim.png" alt="">
+<p class="eyebrow ltr">Language Inputs &amp; Outputs</p>
+<h2 class="title">‫المدخلات والمخرجات: المهارات الست‬</h2>
+<div class="stage"><div class="sp-a"></div><div class="stage-in">
+<div class="io2 rise" style="--i:0">
+<div class="io2-lab"><p class="io2-k">‫المدخلات · Inputs‬</p><p class="io2-f en">WORD → CONNOTATION</p><p class="io2-d">‫اسمع أو اقرأ، وتخيّل المعنى مباشرة‬</p></div>
+<div class="card io2c"><div class="io-h"><div class="ico"><x-icon name="Play"><span class="xi">&#57537;</span></x-icon></div><h3>‫الاستماع‬</h3></div><p class="io2-en ltr">Listening</p></div>
+<div class="card io2c"><div class="io-h"><div class="ico"><x-icon name="Book"><span class="xi">&#57373;</span></x-icon></div><h3>‫القراءة‬</h3></div><p class="io2-en ltr">Reading</p></div>
+<div class="card io2c"><div class="io-h"><div class="ico"><x-icon name="Search"><span class="xi">&#57555;</span></x-icon></div><h3>‫مشاهدة الدلالة‬</h3></div><p class="io2-en ltr">Watching the context</p></div>
+</div>
+<div class="io2 rise" style="--i:1">
+<div class="io2-lab out"><p class="io2-k">‫المخرجات · Outputs‬</p><p class="io2-f en">CONNOTATION → WORD</p><p class="io2-d">‫فكّر في المعنى، ثم اختر الكلمة‬</p></div>
+<div class="card io2c"><div class="io-h"><div class="ico gold"><x-icon name="Chat"><span class="xi">&#57393;</span></x-icon></div><h3>‫التحدث‬</h3></div><p class="io2-en ltr">Speaking</p></div>
+<div class="card io2c"><div class="io-h"><div class="ico gold"><x-icon name="PaperPlane"><span class="xi">&#57530;</span></x-icon></div><h3>‫الكتابة‬</h3></div><p class="io2-en ltr">Writing</p></div>
+<div class="card io2c"><div class="io-h"><div class="ico gold"><x-icon name="Lightbulb"><span class="xi">&#57495;</span></x-icon></div><h3>‫التعبير عن الدلالة‬</h3></div><p class="io2-en ltr">Showing the connotation</p></div>
+</div>
+<div class="card sand io2-banner rise" style="--i:2"><p class="dg-rt">‫كلما تحسّنت المدخلات، تحسّنت المخرجات · The better the inputs, the better the outputs.‬</p></div>
+</div><div class="sp-b"></div></div>
+<div class="pg"></div>
+
+</section>
+
+<section id="adult-methods" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves" src="deck-assets/waves_slim.png" alt="">
+<p class="eyebrow ltr">Can adults acquire a language?</p>
+<h2 class="title">‫هل يستطيع الكبار اكتساب اللغة مثل الأطفال؟‬</h2>
+<div class="stage"><div class="sp-a"></div><div class="stage-in">
+<p class="lead am-lead rise" style="--i:0">‫نعم بالتأكيد، لكنه يحتاج إلى جهد أكبر. وهناك طريقتان:‬</p>
+<div class="grid2 am-grid">
+<div class="card line am rise" style="--i:1"><div class="tc-head"><p class="am-n">1</p><h3>‫العيش مع أهل اللغة‬</h3></div><p class="cp">‫تسافر وتعيش بينهم وتتعامل معهم كل يوم، تمامًا كما يفعل الطفل. أفضل طريقة، لكنها مكلفة.‬</p></div>
+<div class="card deep am rise" style="--i:2"><div class="tc-head"><p class="am-n gold">2</p><h3>‫محاكاة بيئة الطفل‬</h3></div><p class="cp">‫تحيط نفسك باللغة وأنت في بلدك: تسمع وتقرأ وتتكلم وتكتب كل يوم، وتفكّر بالإنجليزية.‬</p><p class="am-tag">‫وهي الطريقة التي اكتسبت بها الإنجليزية شخصيًا‬</p></div>
+</div>
+<div class="card sand am-foot rise" style="--i:3"><p class="dg-rt">‫والجديد اليوم: الذكاء الاصطناعي يجعل هذه المحاكاة أسهل من أي وقت مضى، وهذا موضوع ورشتنا.‬</p></div>
+</div><div class="sp-b"></div></div>
+<div class="pg"></div>
+
+</section>
+
+<section id="s-ai" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves-full" src="deck-assets/waves_full.png" alt="">
+<img class="div-emblem" src="deck-assets/emblem.png" alt="">
+<div class="div-wrap">
+<p class="div-num rise" style="--i:0">02</p>
+<h2 class="div-title rise" style="--i:1">‫ما هو الذكاء الاصطناعي؟‬</h2>
+<p class="div-sub rise" style="--i:2">‫وكيف تطوّر حتى وصل إلى أيدينا؟‬</p>
+</div>
+<div class="pg"></div>
+
+</section>
+
+<section id="what-ai" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves" src="deck-assets/waves_slim.png" alt="">
+<p class="eyebrow ltr">Artificial Intelligence</p>
+<h2 class="title">‫الذكاء الاصطناعي ببساطة‬</h2>
+<div class="stage"><div class="sp-a"></div><div class="stage-in">
+<div class="row ai-row">
+<div class="col ai-text">
+<p class="lead rise" style="--i:0">‫برامج حاسوبية تقوم بمهام كانت تحتاج إلى ذكاء الإنسان، مثل فهم اللغة وتمييز الصور والأصوات واتخاذ القرارات.‬</p>
+<div class="blist rise" style="--i:1">
+<div class="bl"><div class="bl-dot"></div><p class="bl-t">‫<b>الذكاء الاصطناعي AI:</b> المجال الكامل لصناعة آلات «ذكية».‬</p></div>
+<div class="bl"><div class="bl-dot"></div><p class="bl-t">‫<b>تعلّم الآلة ML:</b> برامج تتعلّم من الأمثلة بدل أن نكتب لها القواعد.‬</p></div>
+<div class="bl"><div class="bl-dot"></div><p class="bl-t">‫<b>التعلّم العميق DL:</b> شبكات عصبية بطبقات كثيرة مستوحاة من الدماغ.‬</p></div>
+<div class="bl"><div class="bl-dot"></div><p class="bl-t">‫<b>النماذج اللغوية LLMs:</b> تولّد النص والكلام، مثل <a target="_blank" rel="noopener" href="https://chatgpt.com"><span style="color:#0F7F6C"><b>ChatGPT</b></span></a> و <a target="_blank" rel="noopener" href="https://gemini.google.com"><span style="color:#0F7F6C"><b>Gemini</b></span></a> و <a target="_blank" rel="noopener" href="https://claude.ai"><span style="color:#0F7F6C"><b>Claude</b></span></a>.‬</p></div>
+</div>
+</div>
+<div class="nest fade" style="--i:2">
+<svg class="nest-svg" width="700" height="600" viewBox="0 0 700 600" aria-label="دوائر متداخلة: الذكاء الاصطناعي يحتوي تعلّم الآلة، الذي يحتوي التعلّم العميق، الذي يحتوي النماذج اللغوية">
+<circle cx="350" cy="300" r="290" fill="#E3F3EE"/>
+<circle cx="350" cy="370" r="220" fill="#BEE6DA"/>
+<circle cx="350" cy="440" r="150" fill="#30C0A0"/>
+<circle cx="350" cy="502" r="88" fill="#0B4A44"/>
+</svg>
+<p class="nest-l nl1">‫الذكاء الاصطناعي · AI‬</p>
+<p class="nest-l nl2">‫تعلّم الآلة · ML‬</p>
+<p class="nest-l nl3">‫التعلّم العميق · DL‬</p>
+<p class="nest-l nl4">LLMs<br>ChatGPT</p>
+</div>
+</div>
+</div><div class="sp-b"></div></div>
+<div class="pg"></div>
+
+</section>
+
+<section id="intelligent" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves" src="deck-assets/waves_slim.png" alt="">
+<p class="eyebrow ltr">Is AI really intelligent?</p>
+<h2 class="title">‫هل الذكاء الاصطناعي ذكي فعلًا؟‬</h2>
+<div class="stage"><div class="sp-a"></div><div class="stage-in">
+<div class="row">
+<div class="col int-text">
+<p class="lead rise" style="--i:0">‫يبدو ذكيًا لأنه يتوقّع الكلمة التالية بسرعة هائلة، بناءً على ما تدرّب عليه.‬</p>
+<div class="blist rise" style="--i:1">
+<div class="bl"><div class="bl-dot"></div><p class="bl-t">‫لا «يفهم» كما نفهم نحن: يتعرّف على الأنماط ويحسب الاحتمالات.‬</p></div>
+<div class="bl"><div class="bl-dot"></div><p class="bl-t">‫قوته: سرعة كبيرة جدًا، وتدريب على كميات ضخمة من النصوص.‬</p></div>
+<div class="bl"><div class="bl-dot"></div><p class="bl-t">‫لذلك قد يخطئ وهو واثق تمامًا، وهذا ما يسمّى «الهلوسة».‬</p></div>
+</div>
+<p class="small rise" style="--i:2">‫وما زال العلماء يتناقشون: هل هذا فهم حقيقي أم توقّع متقن جدًا؟‬</p>
+</div>
+<div class="card line int-demo fade" style="--i:2">
+<p class="int-h">‫جرّب أن تكون ChatGPT!‬</p>
+<p class="int-q en">I drink a cup of ____</p>
+<div class="en bars">
+<div class="bar-row"><p class="bar-lab">coffee</p><div class="bar"><div class="bar-fill" style="width:62%"></div></div><p class="bar-val">62%</p></div>
+<div class="bar-row"><p class="bar-lab">tea</p><div class="bar"><div class="bar-fill b2" style="width:31%"></div></div><p class="bar-val">31%</p></div>
+<div class="bar-row"><p class="bar-lab">water</p><div class="bar"><div class="bar-fill b3" style="width:5%"></div></div><p class="bar-val">5%</p></div>
+</div>
+<p class="src">‫احتمالات للتوضيح فقط‬</p>
+<div class="int-guess fragment">
+<p class="int-q2 en">The early bird catches the <b>worm</b>.</p>
+<p class="int-cap">‫أنتم الآن فعلتم ما يفعله النموذج: توقّعتم الكلمة التالية من خبرتكم!‬</p>
+</div>
+</div>
+</div>
+</div><div class="sp-b"></div></div>
+<div class="pg"></div>
+
+</section>
+
+<section id="history" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves" src="deck-assets/waves_slim.png" alt="">
+<p class="eyebrow">1950 → 2026</p>
+<h2 class="title">‫باختصار: كيف وصلنا إلى ChatGPT؟‬</h2>
+<div class="stage"><div class="sp-a"></div><div class="stage-in">
+<div class="tl-wrap">
+<div class="tl-rail"></div>
+<div class="tl">
+<div class="tl-item rise" style="--i:0"><div class="tl-dot"><x-icon name="Lightbulb"><span class="xi">&#57495;</span></x-icon></div><p class="tl-year">1950</p><h3 class="tl-h">‫آلان تورنغ‬</h3><p class="tl-p">‫يسأل: هل تستطيع الآلة أن تفكّر؟‬</p></div>
+<div class="tl-item rise" style="--i:1"><div class="tl-dot"><x-icon name="Chat"><span class="xi">&#57393;</span></x-icon></div><p class="tl-year">1966</p><h3 class="tl-h">‫إليزا ELIZA‬</h3><p class="tl-p">‫أول برنامج محادثة، يعمل بقواعد مكتوبة يدويًا.‬</p></div>
+<div class="tl-item rise" style="--i:2"><div class="tl-dot"><x-icon name="Star"><span class="xi">&#57575;</span></x-icon></div><p class="tl-year">1997</p><h3 class="tl-h">Deep Blue</h3><p class="tl-p">‫حاسوب يهزم بطل العالم في الشطرنج.‬</p></div>
+<div class="tl-item rise" style="--i:3"><div class="tl-dot"><x-icon name="Lightning"><span class="xi">&#57496;</span></x-icon></div><p class="tl-year">2017</p><h3 class="tl-h">Transformer</h3><p class="tl-p">‫طريقة جديدة لفهم الجمل، وهي حرف T في ChatGPT.‬</p></div>
+<div class="tl-item rise" style="--i:4"><div class="tl-dot"><x-icon name="Users"><span class="xi">&#57606;</span></x-icon></div><p class="tl-year">2022</p><h3 class="tl-h">ChatGPT</h3><p class="tl-p">‫الذكاء الاصطناعي يصبح في يد الجميع.‬</p></div>
+<div class="tl-item rise" style="--i:5"><div class="tl-dot"><x-icon name="Globe"><span class="xi">&#57474;</span></x-icon></div><p class="tl-year">2026</p><h3 class="tl-h">‫نحن هنا‬</h3><p class="tl-p">‫مساعدات تتكلم وترى وتنجز المهام.‬</p></div>
+</div>
+</div>
+<p class="tl-note rise" style="--i:6">‫الفكرة باختصار: في البداية كتبنا للآلة قواعد اللغة بأيدينا فلم تنجح كثيرًا، ثم جعلناها تتعلّم من ملايين الأمثلة فنجحت.‬</p>
+</div><div class="sp-b"></div></div>
+<div class="pg"></div>
+
+</section>
+
+<section id="insight" class="dark" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves" src="deck-assets/waves_slim.png" alt="">
+<div class="stage full"><div class="sp-a"></div><div class="stage-in">
+<p class="eyebrow ins-eye rise" style="--i:0">‫الدرس الأهم من هذه القصة‬</p>
+<h2 class="ins-title rise" style="--i:1">‫فشلت الآلة حين علّمناها اللغة بالقواعد، ونجحت حين اكتسبتها من ملايين الأمثلة.‬</h2>
+<div class="grid2 ins-grid">
+<div class="ins-card rise" style="--i:2"><p class="ins-k">‫تعلّم · Learning‬</p><p class="ins-v">‫مثل الأنظمة القديمة: قواعد وحفظ وترجمة، والنتيجة محدودة.‬</p></div>
+<div class="ins-card gold rise" style="--i:3"><p class="ins-k">‫اكتساب · Acquisition‬</p><p class="ins-v">‫مثل النماذج الحديثة: تعرّض كبير وتكرار وأنماط، والنتيجة طلاقة.‬</p></div>
+</div>
+<p class="ins-foot rise" style="--i:4">‫تمامًا كما رأينا مع الطفل وكلمة water: الاكتساب يكون بالتعرّض والدلالة، لا بحفظ القواعد.‬</p>
+</div><div class="sp-b"></div></div>
+<div class="pg"></div>
+
+</section>
+
+<section id="s-learn" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves-full" src="deck-assets/waves_full.png" alt="">
+<img class="div-emblem" src="deck-assets/emblem.png" alt="">
+<div class="div-wrap">
+<p class="div-num rise" style="--i:0">03</p>
+<h2 class="div-title rise" style="--i:1">‫كيف تتعلّم الآلة اللغة؟‬</h2>
+<p class="div-sub rise" style="--i:2">‫الحاسوب لا يفهم إلا الأرقام، فكيف يفهم كلامنا؟‬</p>
+</div>
+<div class="pg"></div>
+
+</section>
+
+<section id="ml" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves" src="deck-assets/waves_slim.png" alt="">
+<p class="eyebrow ltr">Machine Learning</p>
+<h2 class="title">‫تعلّم الآلة: نعلّمها بالأمثلة لا بالقواعد‬</h2>
+<div class="stage"><div class="sp-a"></div><div class="stage-in">
+<div class="flow rise" style="--i:0">
+<p class="flow-lab">‫البرمجة التقليدية‬</p>
+<p class="fbox">‫قواعد يكتبها المبرمج‬</p><p class="fplus">+</p><p class="fbox">‫بيانات‬</p>
+<x-shape kind="arrow-left" class="farrow"></x-shape>
+<p class="fbox dark">‫البرنامج‬</p>
+<x-shape kind="arrow-left" class="farrow"></x-shape>
+<p class="fbox">‫النتائج‬</p>
+<div class="fsp"></div>
+</div>
+<div class="flow rise" style="--i:1">
+<p class="flow-lab">‫تعلّم الآلة‬</p>
+<p class="fbox">‫بيانات‬</p><p class="fplus">+</p><p class="fbox">‫أمثلة مع إجاباتها‬</p>
+<x-shape kind="arrow-left" class="farrow"></x-shape>
+<p class="fbox dark">‫التدريب‬</p>
+<x-shape kind="arrow-left" class="farrow"></x-shape>
+<p class="fbox gold">‫نموذج يكتشف القواعد بنفسه‬</p>
+<div class="fsp"></div>
+</div>
+<div class="row ml-bottom">
+<div class="card sand grow rise" style="--i:2"><h3>‫مثال‬</h3><p class="cp">‫نُري النموذج آلاف الصور مكتوبًا عليها «قطة» أو «ليست قطة»، فيتعلّم التمييز دون أن نشرح له ما هي القطة، تمامًا كما يكتسب الطفل كلمة cat.‬</p></div>
+<div class="card grow rise" style="--i:3"><h3>‫لكن هناك مشكلة‬</h3><p class="cp">‫الحاسوب لا يفهم إلا الأرقام (0 و 1)، لذا يجب أن نحوّل الكلمات إلى أرقام أولًا. كيف؟ هذا ما نراه الآن.‬</p></div>
+</div>
+</div><div class="sp-b"></div></div>
+<div class="pg"></div>
+
+</section>
+
+<section id="tokens" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves" src="deck-assets/waves_slim.png" alt="">
+<p class="eyebrow ltr">Token</p>
+<h2 class="title">‫الرموز: كيف يقطّع النموذج الكلام؟‬</h2>
+<div class="stage"><div class="sp-a"></div><div class="stage-in">
+<div class="card line tok-card rise" style="--i:0">
+<p class="tok-sent en">Learning English is fun!</p>
+<div class="tok-row en">
+<p class="tok t1">Learn</p><p class="tok t2">ing</p><p class="tok t3">␣English</p><p class="tok t1">␣is</p><p class="tok t2">␣fun</p><p class="tok t3">!</p>
+</div>
+<div class="tok-row en">
+<p class="tok id">24603</p><p class="tok id">287</p><p class="tok id">6498</p><p class="tok id">374</p><p class="tok id">2523</p><p class="tok id">0</p>
+</div>
+<p class="src">‫تقسيم وأرقام للتوضيح فقط: لكل نموذج «قاموس» توكنات خاص به‬</p>
+</div>
+<div class="grid4 tok-facts">
+<div class="card rise" style="--i:1"><p class="cp">‫التوكن قطعة نص: كلمة، أو جزء من كلمة، أو علامة ترقيم.‬</p></div>
+<div class="card rise" style="--i:2"><p class="cp">‫في الإنجليزية: كل 100 توكن تساوي تقريبًا 75 كلمة.‬</p></div>
+<div class="card rise" style="--i:3"><p class="cp">‫العربية تحتاج غالبًا إلى توكنات أكثر للمعنى نفسه.‬</p></div>
+<div class="card sand rise" style="--i:4"><p class="cp">‫نموذج Llama 3 دُرّب على أكثر من 15 تريليون توكن!‬</p></div>
+</div>
+</div><div class="sp-b"></div></div>
+<div class="pg"></div>
+
+</section>
+
+<section id="vectors" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves" src="deck-assets/waves_slim.png" alt="">
+<p class="eyebrow ltr">Vector · Embedding</p>
+<h2 class="title">‫المتجهات: الدلالة الضمنية بلغة الآلة‬</h2>
+<div class="stage"><div class="sp-a"></div><div class="stage-in">
+<div class="row">
+<div class="col vec-text">
+<p class="lead rise" style="--i:0">‫كل توكن يتحوّل إلى قائمة طويلة من الأرقام تمثّل «معناه»، نسمّيها متجهًا.‬</p>
+<div class="blist rise" style="--i:1">
+<div class="bl"><div class="bl-dot"></div><p class="bl-t">‫الكلمات المتقاربة في المعنى تكون متقاربة في «خريطة المعنى».‬</p></div>
+<div class="bl"><div class="bl-dot"></div><p class="bl-t">‫والعلاقات بين الكلمات لها اتجاهات ثابتة، فمثلًا:‬</p></div>
+</div>
+<p class="vec-eq en rise" style="--i:2">king − man + woman ≈ queen</p>
+<div class="card sand rise" style="--i:3"><h3>‫تذكّرون الدلالة الضمنية؟‬</h3><p class="cp">‫المتجه هو طريقة الآلة في تخزين الدلالة الضمنية للكلمة: ما يرتبط بها من معانٍ ومشاعر واستعمالات.‬</p></div>
+</div>
+<div class="vmap fade" style="--i:2">
+<svg class="vmap-svg" width="720" height="600" viewBox="0 0 720 600" aria-label="خريطة معنى: الحيوانات متقاربة، والمدن متقاربة، والسهم من man إلى woman يوازي السهم من king إلى queen">
+<rect x="0" y="0" width="720" height="600" rx="28" fill="#F4F8F7"/>
+<ellipse cx="200" cy="170" rx="170" ry="120" fill="#E3F3EE"/>
+<ellipse cx="190" cy="460" rx="160" ry="100" fill="#F6ECDA"/>
+<ellipse cx="520" cy="370" rx="170" ry="190" fill="#EAF0FB"/>
+<circle cx="120" cy="120" r="9" fill="#0B4A44"/><circle cx="250" cy="140" r="9" fill="#0B4A44"/><circle cx="140" cy="220" r="9" fill="#0B4A44"/><circle cx="270" cy="235" r="9" fill="#0B4A44"/>
+<circle cx="110" cy="430" r="9" fill="#9A6620"/><circle cx="250" cy="455" r="9" fill="#9A6620"/><circle cx="150" cy="515" r="9" fill="#9A6620"/>
+<circle cx="440" cy="470" r="9" fill="#2B4C8C"/><circle cx="440" cy="250" r="9" fill="#2B4C8C"/><circle cx="610" cy="470" r="9" fill="#2B4C8C"/><circle cx="610" cy="250" r="9" fill="#2B4C8C"/>
+<path d="M440 455 L440 275" stroke="#B07A33" stroke-width="5" stroke-dasharray="12 9"/>
+<path d="M430 290 L440 265 L450 290" fill="none" stroke="#B07A33" stroke-width="5"/>
+<path d="M610 455 L610 275" stroke="#B07A33" stroke-width="5" stroke-dasharray="12 9"/>
+<path d="M600 290 L610 265 L620 290" fill="none" stroke="#B07A33" stroke-width="5"/>
+</svg>
+<p class="vl" style="left:30px;top:70px">cat</p>
+<p class="vl" style="left:270px;top:95px">kitten</p>
+<p class="vl" style="left:30px;top:228px">dog</p>
+<p class="vl" style="left:290px;top:212px">puppy</p>
+<p class="vl" style="left:18px;top:380px">Riyadh</p>
+<p class="vl" style="left:270px;top:430px">Dammam</p>
+<p class="vl" style="left:170px;top:525px">Jeddah</p>
+<p class="vl" style="left:385px;top:490px">man</p>
+<p class="vl" style="left:370px;top:185px">woman</p>
+<p class="vl" style="left:575px;top:490px">king</p>
+<p class="vl" style="left:565px;top:185px">queen</p>
+</div>
+</div>
+</div><div class="sp-b"></div></div>
+<div class="pg"></div>
+
+</section>
+
+<section id="params" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves" src="deck-assets/waves_slim.png" alt="">
+<p class="eyebrow ltr">Parameters · Weights · Training</p>
+<h2 class="title">‫المعاملات والأوزان: «أزرار» يضبطها التدريب‬</h2>
+<div class="stage"><div class="sp-a"></div><div class="stage-in">
+<div class="row par-loop">
+<div class="card par-step rise" style="--i:0"><p class="par-n">1</p><h3>‫اقرأ‬</h3><p class="cp">I drink a cup of ___‎</p></div>
+<x-shape kind="arrow-left" class="farrow par-arrow"></x-shape>
+<div class="card par-step rise" style="--i:1"><p class="par-n">2</p><h3>‫خمّن‬</h3><p class="cp">‫التخمين: <span class="en">tea</span>‬</p></div>
+<x-shape kind="arrow-left" class="farrow par-arrow"></x-shape>
+<div class="card par-step rise" style="--i:2"><p class="par-n">3</p><h3>‫قارن‬</h3><p class="cp">‫الصحيح: <span class="en">coffee</span>‬</p></div>
+<x-shape kind="arrow-left" class="farrow par-arrow"></x-shape>
+<div class="card par-step rise" style="--i:3"><p class="par-n">4</p><h3>‫عدّل الأوزان‬</h3><p class="cp">‫تعديل بسيط، ثم كرّر مليارات المرات‬</p></div>
+</div>
+<div class="grid3 par-facts">
+<div class="card line rise" style="--i:4"><p class="big">‫175 مليار‬</p><p class="cp">‫مُعامِل في GPT-3 عام 2020‬</p></div>
+<div class="card line rise" style="--i:5"><p class="big gold">‫405 مليار‬</p><p class="cp">‫مُعامِل في Llama 3.1 المفتوح عام 2024‬</p></div>
+<div class="card deep rise" style="--i:6"><h3>‫التدريب ≠ الاستخدام‬</h3><p class="cp">‫التدريب (Training): ضبط الأوزان. الاستدلال (Inference): استخدام النموذج بعد تدريبه.‬</p></div>
+</div>
+<p class="txt par-analogy rise" style="--i:7">‫تشبيه: مثل عازف يضبط أوتار العود مرة بعد مرة، حتى يصبح اللحن صحيحًا.‬</p>
+</div><div class="sp-b"></div></div>
+<div class="pg"></div>
+
+</section>
+
+<section id="child-vs-ai" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves" src="deck-assets/waves_slim.png" alt="">
+<p class="eyebrow ltr">Child vs. AI</p>
+<h2 class="title">‫الآلة تكتسب اللغة مثل الطفل تقريبًا‬</h2>
+<div class="stage"><div class="sp-a"></div><div class="stage-in">
+<table class="cmp rise" style="--i:0">
+<tr class="cmp-head"><th style="width:39%">‫النموذج اللغوي‬</th><th style="width:39%">‫الطفل‬</th><th style="width:22%">‫الجانب‬</th></tr>
+<tr><td>‫نصوص، ومؤخرًا صور وأصوات‬</td><td>‫تجارب حقيقية: يرى ويلمس ويشعر‬</td><td class="cv-k">‫مصدر التعلّم‬</td></tr>
+<tr><td>‫تريليونات الكلمات‬</td><td>‫ملايين الكلمات في سنواته الأولى‬</td><td class="cv-k">‫كمية اللغة‬</td></tr>
+<tr><td>‫تعرّض وتكرار وأنماط‬</td><td>‫تعرّض وتكرار ودلالة‬</td><td class="cv-k">‫طريقة التعلّم‬</td></tr>
+<tr><td>‫مرتبط بالإحصاء والأنماط‬</td><td>‫مرتبط بالواقع والمشاعر‬</td><td class="cv-k">‫المعنى‬</td></tr>
+<tr><td>‫طلاقة مذهلة، مع هلوسة أحيانًا‬</td><td>‫فهم عميق يكبر مع الوقت‬</td><td class="cv-k">‫النتيجة‬</td></tr>
+</table>
+<div class="card deep cv-banner rise" style="--i:1"><p class="cv-bt">‫القاسم المشترك: مدخلات كثيرة + تكرار = اكتساب. وهذه وصفتك أنت أيضًا.‬</p></div>
+</div><div class="sp-b"></div></div>
+<div class="pg"></div>
+
+</section>
+
+<section id="s-goodbad" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves-full" src="deck-assets/waves_full.png" alt="">
+<img class="div-emblem" src="deck-assets/emblem.png" alt="">
+<div class="div-wrap">
+<p class="div-num rise" style="--i:0">04</p>
+<h2 class="div-title rise" style="--i:1">‫هل الذكاء الاصطناعي مفيد أم ضار للتعلّم؟‬</h2>
+<p class="div-sub rise" style="--i:2">‫الجواب باختصار: يعتمد على طريقة استخدامك له‬</p>
+</div>
+<div class="pg"></div>
+
+</section>
+
+<section id="tutor-crutch" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves" src="deck-assets/waves_slim.png" alt="">
+<p class="eyebrow ltr">It depends on how you use it</p>
+<h2 class="title">‫أداة ذات حدّين: معلّم أم عكّاز؟‬</h2>
+<div class="stage"><div class="sp-a"></div><div class="stage-in">
+<div class="grid2 tc-grid">
+<div class="card good rise" style="--i:0">
+<div class="tc-head"><div class="ico mint"><x-icon name="CheckCircle"><span class="xi">&#57404;</span></x-icon></div><h3>‫معلّم · Tutor‬</h3></div>
+<div class="blist tc-list">
+<div class="bl"><div class="bl-dot"></div><p class="bl-t">‫تكتب أنت أولًا، ثم تطلب المراجعة والشرح.‬</p></div>
+<div class="bl"><div class="bl-dot"></div><p class="bl-t">‫تسأل «كيف؟» و«لماذا؟» لا «ماذا؟» فقط.‬</p></div>
+<div class="bl"><div class="bl-dot"></div><p class="bl-t">‫يختبرك ويصحّح أخطاءك ويشجّعك.‬</p></div>
+<div class="bl"><div class="bl-dot"></div><p class="bl-t">‫تتحدث معه يوميًا بلا خجل.‬</p></div>
+<div class="bl"><div class="bl-dot"></div><p class="bl-t">‫تتحقّق من معلوماته قبل أن تعتمدها.‬</p></div>
+</div>
+</div>
+<div class="card bad rise" style="--i:1">
+<div class="tc-head"><div class="ico red"><x-icon name="Warning"><span class="xi">&#57609;</span></x-icon></div><h3>‫عكّاز · Crutch‬</h3></div>
+<div class="blist tc-list">
+<div class="bl"><div class="bl-dot"></div><p class="bl-t">‫يكتب المقال عنك وتسلّمه كما هو.‬</p></div>
+<div class="bl"><div class="bl-dot"></div><p class="bl-t">‫تنسخ الإجابة دون أن تفهمها.‬</p></div>
+<div class="bl"><div class="bl-dot"></div><p class="bl-t">‫تصدّق كل ما يقوله دون تحقّق.‬</p></div>
+<div class="bl"><div class="bl-dot"></div><p class="bl-t">‫تترجم كل شيء بدل التفكير بالإنجليزية.‬</p></div>
+<div class="bl"><div class="bl-dot"></div><p class="bl-t">‫تفقد مهارتك بمجرد أن يغيب.‬</p></div>
+</div>
+</div>
+</div>
+<p class="tc-quote rise" style="--i:2">‫«الذكاء الاصطناعي مثل أي أداة: إن عرفت كيف تستخدمه للتعلّم، أصبح من أفضل المصادر على الإطلاق.»‬</p>
+</div><div class="sp-b"></div></div>
+<div class="pg"></div>
+
+</section>
+
+<section id="evidence" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves" src="deck-assets/waves_slim.png" alt="">
+<p class="eyebrow ltr">What does the research say?</p>
+<h2 class="title">‫ماذا وجد الباحثون؟‬</h2>
+<div class="stage"><div class="sp-a"></div><div class="stage-in">
+<div class="grid2 ev2">
+<div class="card good rise" style="--i:0">
+<div class="tc-head"><div class="ico mint"><x-icon name="CheckCircle"><span class="xi">&#57404;</span></x-icon></div><h3>‫حين يكون معلّمًا يوجّهك‬</h3></div>
+<div class="st"><p class="st-big">‫سنتان‬</p><div><p class="st-t">‫تقريبًا من التقدّم في 6 أسابيع فقط: طلاب في نيجيريا تعلّموا الإنجليزية مع Copilot وبإشراف معلّميهم.‬</p><p class="st-src">‫البنك الدولي · 2025‬</p></div></div>
+<div class="st"><p class="st-big">×2</p><div><p class="st-t">‫تعلّم طلاب الفيزياء أكثر من الضعف في وقت أقل، مع معلّم ذكي صُمّم ليسأل ويوجّه.‬</p><p class="st-src">‫جامعة هارفارد · 2025‬</p></div></div>
+</div>
+<div class="card bad rise" style="--i:1">
+<div class="tc-head"><div class="ico red"><x-icon name="Warning"><span class="xi">&#57609;</span></x-icon></div><h3>‫حين يكون عكّازًا يحلّ عنك‬</h3></div>
+<div class="st"><p class="st-big">−17%</p><div><p class="st-t">‫طلاب استخدموا ChatGPT بلا ضوابط في الرياضيات: تحسّنوا في التمارين، ثم كانت نتيجتهم في الاختبار أقل من غيرهم.‬</p><p class="st-src">‫جامعة بنسلفانيا · مجلة PNAS · 2025‬</p></div></div>
+<div class="st"><p class="st-big">83%</p><div><p class="st-t">‫ممن كتبوا مقالاتهم بـ ChatGPT لم يستطيعوا أن يقتبسوا جملة صحيحة مما كتبوه قبل دقائق.‬</p><p class="st-src">‫MIT · 2025 · دراسة أولية على 54 مشاركًا‬</p></div></div>
+</div>
+</div>
+<div class="card deep ev2-banner rise" style="--i:2"><p class="cv-bt">‫النتيجة: الأداة نفسها قد تضاعف تعلّمك أو تضعفه. الفرق في طريقة استخدامك لها.‬</p></div>
+</div><div class="sp-b"></div></div>
+<div class="pg"></div>
+
+</section>
+
+<section id="dangers" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves" src="deck-assets/waves_slim.png" alt="">
+<p class="eyebrow ltr">The risks</p>
+<h2 class="title">‫كيف يضرّك الذكاء الاصطناعي؟‬</h2>
+<div class="stage"><div class="sp-a"></div><div class="stage-in">
+<div class="grid3 dg-grid">
+<div class="card rise" style="--i:0"><div class="ico red"><x-icon name="Warning"><span class="xi">&#57609;</span></x-icon></div><h3>‫الاعتماد بدل التعلّم‬</h3><p class="cp">‫يكتب لك المقال فتنال الدرجة، وتبقى كتابتك كما هي. الصحيح: اكتب أنت، ثم اطلب المراجعة والشرح.‬</p></div>
+<div class="card rise" style="--i:1"><div class="ico gold"><x-icon name="Lightning"><span class="xi">&#57496;</span></x-icon></div><h3>‫الهلوسة · Hallucination‬</h3><p class="cp">‫يخطئ وهو واثق ومقنع جدًا. في 2023 قدّم محامٍ أمريكي للمحكمة قضايا وهمية اخترعها ChatGPT. لذلك تحقّق دائمًا.‬</p></div>
+<div class="card rise" style="--i:2"><div class="ico"><x-icon name="Lock"><span class="xi">&#57505;</span></x-icon></div><h3>‫الخصوصية‬</h3><p class="cp">‫لا تشارك بياناتك الشخصية أو كلمات المرور أو أي معلومات حساسة عنك أو عن غيرك.‬</p></div>
+</div>
+<div class="card sand dg-rule rise" style="--i:3"><p class="dg-rt">‫القاعدة: استخدمه معلّمًا يراجعك، لا كاتبًا ينوب عنك، وتحقّق من أي معلومة مهمة.‬</p></div>
+</div><div class="sp-b"></div></div>
+<div class="pg"></div>
+
+</section>
+
+<section id="s-ask" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves-full" src="deck-assets/waves_full.png" alt="">
+<img class="div-emblem" src="deck-assets/emblem.png" alt="">
+<div class="div-wrap">
+<p class="div-num rise" style="--i:0">05</p>
+<h2 class="div-title rise" style="--i:1">‫فن السؤال‬</h2>
+<p class="div-sub rise" style="--i:2">‫كيف تجعل الذكاء الاصطناعي يعلّمك، بدل أن يكتب عنك؟‬</p>
+</div>
+<div class="pg"></div>
+
+</section>
+
+<section id="what-how-why" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves" src="deck-assets/waves_slim.png" alt="">
+<p class="eyebrow ltr">WHAT · HOW · WHY</p>
+<h2 class="title">‫القاعدة الذهبية: لا تسأل «ماذا؟» فقط‬</h2>
+<div class="stage"><div class="sp-a"></div><div class="stage-in">
+<div class="grid3 whw">
+<div class="card line rise" style="--i:0"><p class="whw-k">‫ماذا؟ <span class="en">WHAT</span>‬</p><p class="prompt">What is the difference between since and for?</p><p class="whw-r">‫تحصل على معلومة.‬</p></div>
+<div class="card line rise" style="--i:1"><p class="whw-k">‫كيف؟ <span class="en">HOW</span>‬</p><p class="prompt">How do native speakers use since and for in daily conversation? Give me 5 real examples.</p><p class="whw-r">‫تحصل على مهارة.‬</p></div>
+<div class="card line rise" style="--i:2"><p class="whw-k">‫لماذا؟ <span class="en">WHY</span>‬</p><p class="prompt">Why do we say "for five years" but not "since five years"?</p><p class="whw-r">‫تحصل على فهم يبقى معك.‬</p></div>
+</div>
+<p class="txt whw-foot rise" style="--i:3">‫كلما عمّقت سؤالك تعلّمت أكثر، ولم تكتفِ بالجواب الجاهز.‬</p>
+</div><div class="sp-b"></div></div>
+<div class="pg"></div>
+
+</section>
+
+<section id="prompt-formula" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves" src="deck-assets/waves_slim.png" alt="">
+<p class="eyebrow">‫فكّر معي‬</p>
+<h2 class="title">‫كيف تطلب من الذكاء الاصطناعي أن يعلّمك؟‬</h2>
+<div class="stage"><div class="sp-a"></div><div class="stage-in">
+<p class="lead pf-lead rise" style="--i:0">‫كثير من الطلاب لا يعرفون مستواهم. والحل بسيط: دعه يختبرك أولًا، ثم يعلّمك على قدر مستواك.‬</p>
+<div class="grid5 pf-grid">
+<div class="pf rise" style="--i:1"><p class="pf-n">1</p><h3 class="pf-h">‫الدور‬</h3><p class="pf-en ltr">Role</p><p class="pf-ex ltr">Act as my patient English tutor.</p><p class="pf-why">‫يحدّد له كيف يتعامل معك‬</p></div>
+<div class="pf rise" style="--i:2"><p class="pf-n">2</p><h3 class="pf-h">‫اختبار المستوى‬</h3><p class="pf-en ltr">Level check</p><p class="pf-ex ltr">First ask me 3 short questions to find my level.</p><p class="pf-why">‫لا تحتاج أن تعرف مستواك‬</p></div>
+<div class="pf rise" style="--i:3"><p class="pf-n">3</p><h3 class="pf-h">‫المهمة‬</h3><p class="pf-en ltr">Task</p><p class="pf-ex ltr">Then help me practise at that level.</p><p class="pf-why">‫تدريب على قدر مستواك‬</p></div>
+<div class="pf rise" style="--i:4"><p class="pf-n">4</p><h3 class="pf-h">‫التصحيح‬</h3><p class="pf-en ltr">Feedback</p><p class="pf-ex ltr">Don't just correct me. Explain and give me a hint.</p><p class="pf-why">‫تصحّح بنفسك فتتعلّم‬</p></div>
+<div class="pf rise" style="--i:5"><p class="pf-n">5</p><h3 class="pf-h">‫القواعد‬</h3><p class="pf-en ltr">Rules</p><p class="pf-ex ltr">Simple English. One question at a time.</p><p class="pf-why">‫لا يغرقك بالكلام‬</p></div>
+</div>
+<p class="txt pf-next rise" style="--i:6">‫اجمعها في أمر واحد، وستجده جاهزًا في الشريحة التالية وفي تطبيق <a target="_blank" rel="noopener" href="https://mohd-echoread.web.app/"><span style="color:#0F7F6C"><b>EchoRead</b></span></a>.‬</p>
+</div><div class="sp-b"></div></div>
+<div class="pg"></div>
+
+</section>
+
+<section id="prompt-ready" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves" src="deck-assets/waves_slim.png" alt="">
+<p class="eyebrow ltr">Copy &amp; paste</p>
+<h2 class="title">‫الأمر الجاهز: انسخه وجرّبه الآن‬</h2>
+<div class="stage"><div class="sp-a"></div><div class="stage-in">
+<div class="grid2 pr-grid">
+<div class="pr-col rise" style="--i:0"><p class="pr-lab">‫بالإنجليزية‬</p><p class="prompt">Act as my patient English tutor. I don't know my level, so first ask me 3 short questions, one at a time, to find it. Then help me practise at that level. When I make a mistake, don't just correct it: explain it simply (in Arabic if I'm a beginner) and give me a hint so I can fix it myself. Use simple English and ask me one question at a time.</p></div>
+<div class="pr-col rise" style="--i:1"><p class="pr-lab">‫أو بالعربية إن كنت مبتدئًا‬</p><p class="prompt ar">‫تصرّف كمعلّم لغة إنجليزية صبور. أنا لا أعرف مستواي، فاسألني أولًا 3 أسئلة قصيرة، سؤالًا واحدًا في كل مرة، لتعرف مستواي. ثم درّبني على قدر مستواي. وإذا أخطأت فلا تكتفِ بتصحيح الخطأ: اشرحه لي ببساطة بالعربية، وأعطني تلميحًا لأصحّحه بنفسي. استخدم إنجليزية بسيطة، واسألني سؤالًا واحدًا في كل مرة.‬</p></div>
+</div>
+<div class="pr-tips rise" style="--i:2">
+<p class="pr-tip">‫تعرف مستواك؟ اكتبه بدل الاختبار‬</p>
+<p class="pr-tip">‫أضف ما تحب: كرة القدم، الطبخ، السفر‬</p>
+<p class="pr-tip">‫استخدمه مع وضع التعلّم Study mode‬</p>
+</div>
+</div><div class="sp-b"></div></div>
+<div class="pg"></div>
+
+</section>
+
+<section id="learning-modes" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves" src="deck-assets/waves_slim.png" alt="">
+<p class="eyebrow ltr">Study mode · Guided Learning · Learning</p>
+<h2 class="title">‫أوضاع التعلّم: يسألك بدل أن يعطيك الجواب‬</h2>
+<div class="stage"><div class="sp-a"></div><div class="stage-in">
+<div class="grid3 lm2">
+<div class="card line rise" style="--i:0"><div class="tool-top"><h3 class="ltr lm-name"><a target="_blank" rel="noopener" href="https://chatgpt.com/studymode"><span style="color:#0B4A44"><b>ChatGPT · Study mode</b></span></a></h3><div class="ico"><x-icon name="Book"><span class="xi">&#57373;</span></x-icon></div></div><p class="lm2-k">‫التفعيل‬</p><p class="lm2-how">‫من زر + اختر Study، أو افتح الرابط chatgpt.com/studymode‬</p><p class="lm2-k">‫ماذا يفعل؟‬</p><p class="cp">‫يسألك ويختبرك خطوة بخطوة بدل أن يعطيك الحل كاملًا.‬</p></div>
+<div class="card line rise" style="--i:1"><div class="tool-top"><h3 class="ltr lm-name"><a target="_blank" rel="noopener" href="https://gemini.google.com"><span style="color:#0B4A44"><b>Gemini · Guided Learning</b></span></a></h3><div class="ico mint"><x-icon name="Lightbulb"><span class="xi">&#57495;</span></x-icon></div></div><p class="lm2-k">‫التفعيل‬</p><p class="lm2-how">‫من زر + أو Tools اختر Guided Learning، بعد تسجيل الدخول بحساب Google‬</p><p class="lm2-k">‫ماذا يفعل؟‬</p><p class="cp">‫يشرح بالصور والأمثلة، ويتأكد من فهمك بأسئلة قصيرة.‬</p></div>
+<div class="card line rise" style="--i:2"><div class="tool-top"><h3 class="ltr lm-name"><a target="_blank" rel="noopener" href="https://claude.ai"><span style="color:#0B4A44"><b>Claude · Learning</b></span></a></h3><div class="ico gold"><x-icon name="GraduationCap"><span class="xi">&#57475;</span></x-icon></div></div><p class="lm2-k">‫التفعيل‬</p><p class="lm2-how">‫من Customize ثم Skills أضف مهارة Learning (حسب خطة حسابك)‬</p><p class="lm2-k">‫ماذا يفعل؟‬</p><p class="cp">‫يقودك بالأسئلة لتصل إلى الجواب بنفسك، بأسلوب سقراطي.‬</p></div>
+</div>
+<div class="pr-tips rise" style="--i:3">
+<p class="pr-tip">‫قل له هدفك ومستواك، أو دعه يختبرك‬</p>
+<p class="pr-tip">‫حاول أن تجيب بنفسك قبل أن تطلب تلميحًا‬</p>
+<p class="pr-tip">‫في النهاية اطلب منه اختبارًا قصيرًا فيما تعلّمته‬</p>
+</div>
+<p class="txt lm2-fall rise" style="--i:4">‫لا يوجد وضع تعلّم في أداتك؟ اكتب في أول رسالة: <span class="en hl-teal"><b>Help me learn this step by step. Don't give me the answer right away.‎</b></span>‬</p>
+</div><div class="sp-b"></div></div>
+<div class="pg"></div>
+
+</section>
+
+<section id="modes-live" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves" src="deck-assets/waves_slim.png" alt="">
+<p class="eyebrow ltr">Live demo</p>
+<h2 class="title">‫تجربة حيّة: لنجرّب وضع التعلّم معًا‬</h2>
+<div class="stage"><div class="sp-a"></div><div class="stage-in">
+<div class="row ml2-row">
+<div class="col ml2-steps">
+<div class="dstep rise" style="--i:0"><p class="dnum">1</p><p class="dtxt">‫افتح <a target="_blank" rel="noopener" href="https://chatgpt.com/studymode"><span style="color:#0F7F6C"><b>chatgpt.com/studymode</b></span></a> أو <a target="_blank" rel="noopener" href="https://gemini.google.com"><span style="color:#0F7F6C"><b>gemini.google.com</b></span></a>‬</p></div>
+<div class="dstep rise" style="--i:1"><p class="dnum">2</p><p class="dtxt">‫تأكد أن وضع التعلّم مفعّل: Study أو Guided Learning‬</p></div>
+<div class="dstep rise" style="--i:2"><p class="dnum">3</p><p class="dtxt">‫الصق أحد الأوامر المجاورة‬</p></div>
+<div class="dstep rise" style="--i:3"><p class="dnum">4</p><p class="dtxt">‫أجيبوا أنتم في الدردشة، وأنا أكتب إجاباتكم كما هي‬</p></div>
+</div>
+<div class="col ml2-prompts fade" style="--i:2">
+<p class="ml2-lab">‫مفردات‬</p>
+<p class="prompt">Teach me the difference between say, tell and speak. Go step by step and quiz me at the end.</p>
+<p class="ml2-lab">‫محادثة‬</p>
+<p class="prompt">Help me practise a job interview in English. Ask me one question at a time and correct my answers.</p>
+<p class="ml2-lab">‫قواعد‬</p>
+<p class="prompt">Teach me the present perfect using examples from football. Check my understanding with short questions.</p>
+</div>
+</div>
+</div><div class="sp-b"></div></div>
+<div class="pg"></div>
+
+</section>
+
+<section id="s-ai-acq" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves-full" src="deck-assets/waves_full.png" alt="">
+<img class="div-emblem" src="deck-assets/emblem.png" alt="">
+<div class="div-wrap">
+<p class="div-num rise" style="--i:0">06</p>
+<h2 class="div-title rise" style="--i:1">‫الذكاء الاصطناعي في خدمة الاكتساب‬</h2>
+<p class="div-sub rise" style="--i:2">‫كيف نحاكي بيئة الطفل بأدوات اليوم؟‬</p>
+</div>
+<div class="pg"></div>
+
+</section>
+
+<section id="inputs-outputs" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves" src="deck-assets/waves_slim.png" alt="">
+<p class="eyebrow ltr">Inputs &amp; Outputs</p>
+<h2 class="title">‫لكل مهارة أداة تساعدك‬</h2>
+<div class="stage"><div class="sp-a"></div><div class="stage-in">
+<p class="io-lab">‫المدخلات · Inputs‬</p>
+<div class="grid3 io-grid">
+<div class="card  io rise" style="--i:0"><div class="io-h"><div class="ico"><x-icon name="Play"><span class="xi">&#57537;</span></x-icon></div><h3>‫الاستماع‬</h3></div><p class="cp">‫محادثة صوتية مع <a target="_blank" rel="noopener" href="https://gemini.google.com"><span style="color:#0F7F6C"><b>Gemini Live</b></span></a>، و <a target="_blank" rel="noopener" href="https://notebooklm.google.com"><span style="color:#0F7F6C"><b>NotebookLM</b></span></a> يحوّل أي مقال إلى حوار صوتي.‬</p></div>
+<div class="card  io rise" style="--i:1"><div class="io-h"><div class="ico"><x-icon name="Book"><span class="xi">&#57373;</span></x-icon></div><h3>‫القراءة‬</h3></div><p class="cp">‫قصص على مستواك واهتماماتك، و <a target="_blank" rel="noopener" href="https://coach.microsoft.com"><span style="color:#0F7F6C"><b>Reading Coach</b></span></a> و <a target="_blank" rel="noopener" href="https://github.com/LuteOrg/lute-v3"><span style="color:#0F7F6C"><b>Lute</b></span></a>.‬</p></div>
+<div class="card  io rise" style="--i:2"><div class="io-h"><div class="ico"><x-icon name="Search"><span class="xi">&#57555;</span></x-icon></div><h3>‫مشاهدة الدلالة‬</h3></div><p class="cp">‫<a target="_blank" rel="noopener" href="https://youglish.com"><span style="color:#0F7F6C"><b>YouGlish</b></span></a>: اسمع الكلمة في مقاطع حقيقية، و <a target="_blank" rel="noopener" href="https://www.languagereactor.com"><span style="color:#0F7F6C"><b>Language Reactor</b></span></a>.‬</p></div>
+</div>
+<p class="io-lab">‫المخرجات · Outputs‬</p>
+<div class="grid3 io-grid">
+<div class="card sand io rise" style="--i:3"><div class="io-h"><div class="ico gold"><x-icon name="Chat"><span class="xi">&#57393;</span></x-icon></div><h3>‫التحدث‬</h3></div><p class="cp">‫محادثة صوتية ولعب أدوار، و <a target="_blank" rel="noopener" href="https://mohd-echoread.web.app/"><span style="color:#0F7F6C"><b>EchoRead</b></span></a> للقراءة بصوت عالٍ.‬</p></div>
+<div class="card sand io rise" style="--i:4"><div class="io-h"><div class="ico gold"><x-icon name="PaperPlane"><span class="xi">&#57530;</span></x-icon></div><h3>‫الكتابة‬</h3></div><p class="cp">‫اكتب يومياتك ثم اطلب مراجعتها، و <a target="_blank" rel="noopener" href="https://languagetool.org"><span style="color:#0F7F6C"><b>LanguageTool</b></span></a>.‬</p></div>
+<div class="card sand io rise" style="--i:5"><div class="io-h"><div class="ico gold"><x-icon name="Lightbulb"><span class="xi">&#57495;</span></x-icon></div><h3>‫التعبير عن الدلالة‬</h3></div><p class="cp">‫اشرح الكلمة بأسلوبك، واطلب من الذكاء الاصطناعي تقييم شرحك.‬</p></div>
+</div>
+</div><div class="sp-b"></div></div>
+<div class="pg"></div>
+
+</section>
+
+<section id="connotation-ai" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves" src="deck-assets/waves_slim.png" alt="">
+<p class="eyebrow ltr">Connotation</p>
+<h2 class="title">‫اسأله عن الدلالة، لا عن الترجمة‬</h2>
+<div class="stage"><div class="sp-a"></div><div class="stage-in">
+<div class="row con-row">
+<div class="col con-left">
+<div class="con-scale rise" style="--i:0">
+<div class="con-w pos"><p class="con-word en">slim</p><p class="con-tag">‫إيجابية: رشيق‬</p></div>
+<div class="con-w neu"><p class="con-word en">thin</p><p class="con-tag">‫محايدة: نحيف‬</p></div>
+<div class="con-w neg"><p class="con-word en">skinny</p><p class="con-tag">‫سلبية: نحيف جدًا‬</p></div>
+</div>
+<p class="txt rise" style="--i:1">‫الترجمة الحرفية تعطيك المعنى نفسه للكلمات الثلاث، لكن المتحدث الأصلي يشعر بفرق كبير.‬</p>
+<p class="txt rise" style="--i:2">‫جرّب أيضًا: <span class="en hl-teal">house / home</span> · <span class="en hl-teal">cheap / affordable</span> · <span class="en hl-teal">I'm fine / I'm good</span>‬</p>
+</div>
+<div class="col con-right">
+<p class="txt con-lab rise" style="--i:3">‫اسأل الذكاء الاصطناعي هكذا:‬</p>
+<p class="prompt rise" style="--i:4">Explain the connotation of slim, thin and skinny. How does a native speaker feel each one? Give me a real situation for each, and one example where using the wrong word sounds rude.</p>
+</div>
+</div>
+</div><div class="sp-b"></div></div>
+<div class="pg"></div>
+
+</section>
+
+<section id="fun" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves" src="deck-assets/waves_slim.png" alt="">
+<p class="eyebrow ltr">Make it fun</p>
+<h2 class="title">‫حوّل التعلّم إلى متعة‬</h2>
+<div class="stage"><div class="sp-a"></div><div class="stage-in">
+<div class="mgrid fun-grid">
+<div class="frow">
+<div class="card rise" style="--i:0"><div class="io-h"><div class="ico"><x-icon name="Users"><span class="xi">&#57606;</span></x-icon></div><h3>‫لعب الأدوار‬</h3></div><p class="cp">‫مقابلة عمل، مطار، فندق، عيادة: تدرّب على المواقف قبل أن تعيشها.‬</p></div>
+<div class="card rise" style="--i:1"><div class="io-h"><div class="ico gold"><x-icon name="Search"><span class="xi">&#57555;</span></x-icon></div><h3>‫مغامرة نصية‬</h3></div><p class="cp">‫«أنت محقق في مكتبة قديمة»، والقصة تتقدّم بإجاباتك بالإنجليزية.‬</p></div>
+<div class="card rise" style="--i:2"><div class="io-h"><div class="ico"><x-icon name="Lightbulb"><span class="xi">&#57495;</span></x-icon></div><h3>‫لعبة 20 سؤالًا‬</h3></div><p class="cp">‫الذكاء الاصطناعي يفكّر في شيء، وأنت تخمّن بأسئلة إنجليزية.‬</p></div>
+</div>
+<div class="frow">
+<div class="card rise" style="--i:3"><div class="io-h"><div class="ico gold"><x-icon name="Star"><span class="xi">&#57575;</span></x-icon></div><h3>‫قصص عن شغفك‬</h3></div><p class="cp">‫كرة القدم، الطبخ، الألعاب: اطلب قصصًا على مستواك عمّا تحب.‬</p></div>
+<div class="card rise" style="--i:4"><div class="io-h"><div class="ico"><x-icon name="Activity"><span class="xi">&#57344;</span></x-icon></div><h3>‫تحدّي النطق‬</h3></div><p class="cp">‫في <a target="_blank" rel="noopener" href="https://mohd-echoread.web.app/"><span style="color:#0F7F6C"><b>EchoRead</b></span></a>: هل تنطق P و B بشكل صحيح؟‬</p></div>
+<div class="card rise" style="--i:5"><div class="io-h"><div class="ico gold"><x-icon name="GraduationCap"><span class="xi">&#57475;</span></x-icon></div><h3>‫بطاقات Anki‬</h3></div><p class="cp">‫اطلب منه تحويل كلماتك الجديدة إلى بطاقات مراجعة لتطبيق <a target="_blank" rel="noopener" href="https://apps.ankiweb.net"><span style="color:#0F7F6C"><b>Anki</b></span></a>.‬</p></div>
+</div>
+</div>
+</div><div class="sp-b"></div></div>
+<div class="pg"></div>
+
+</section>
+
+<section id="s-tools" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves-full" src="deck-assets/waves_full.png" alt="">
+<img class="div-emblem" src="deck-assets/emblem.png" alt="">
+<div class="div-wrap">
+<p class="div-num rise" style="--i:0">07</p>
+<h2 class="div-title rise" style="--i:1">‫أفضل الأدوات المجانية ومفتوحة المصدر‬</h2>
+<p class="div-sub rise" style="--i:2">‫اضغط على اسم أي أداة لفتحها، وستجدها كلها أيضًا داخل EchoRead‬</p>
+</div>
+<div class="pg"></div>
+
+</section>
+
+<section id="tools-assistants" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves" src="deck-assets/waves_slim.png" alt="">
+<p class="eyebrow ltr">AI tutors</p>
+<h2 class="title">‫مساعدون أذكياء: هل هم مجانيون فعلًا؟‬</h2>
+<div class="stage"><div class="sp-a"></div><div class="stage-in">
+<div class="mgrid tool-grid">
+<div class="frow">
+<div class="card line tool rise" style="--i:0"><div class="tool-top"><h3 class="ltr tool-name"><a target="_blank" rel="noopener" href="https://chatgpt.com"><span style="color:#0B4A44"><b>ChatGPT</b></span></a></h3><p class="badge free">‫خطة مجانية‬</p></div><p class="cp">‫المحادثة ووضع الدراسة متاحان مجانًا، مع حدود يومية للصوت والصور ورفع الملفات.‬</p></div>
+<div class="card line tool rise" style="--i:1"><div class="tool-top"><h3 class="ltr tool-name"><a target="_blank" rel="noopener" href="https://gemini.google.com"><span style="color:#0B4A44"><b>Gemini</b></span></a></h3><p class="badge free">‫خطة مجانية‬</p></div><p class="cp">‫Guided Learning والمحادثة الصوتية Gemini Live، بحساب Google.‬</p></div>
+<div class="card line tool rise" style="--i:2"><div class="tool-top"><h3 class="ltr tool-name"><a target="_blank" rel="noopener" href="https://claude.ai"><span style="color:#0B4A44"><b>Claude</b></span></a></h3><p class="badge free">‫خطة مجانية‬</p></div><p class="cp">‫ممتاز في الشرح والتصحيح، مع حدّ لعدد الرسائل في الخطة المجانية.‬</p></div>
+</div>
+<div class="frow">
+<div class="card line tool rise" style="--i:3"><div class="tool-top"><h3 class="ltr tool-name"><a target="_blank" rel="noopener" href="https://copilot.microsoft.com"><span style="color:#0B4A44"><b>Microsoft Copilot</b></span></a></h3><p class="badge free">‫خطة مجانية‬</p></div><p class="cp">‫بحساب Microsoft، وهو المساعد الذي استُخدم في تجربة نيجيريا.‬</p></div>
+<div class="card line tool rise" style="--i:4"><div class="tool-top"><h3 class="ltr tool-name"><a target="_blank" rel="noopener" href="https://chat.deepseek.com"><span style="color:#0B4A44"><b>DeepSeek</b></span></a></h3><p class="badge open">‫مجاني · مفتوح الأوزان‬</p></div><p class="cp">‫نموذج مفتوح الأوزان. تنبيه: بياناتك تُحفظ على خوادم في الصين.‬</p></div>
+<div class="card sand tool rise" style="--i:5"><h3>‫هل هي مجانية فعلًا؟‬</h3><p class="cp">‫نعم، ولكلٍّ منها خطة مجانية تكفي لتعلّم اللغة. أمّا المزايا الأقوى فلها حدود يومية، وتُفتح بالكامل في الاشتراك المدفوع.‬</p></div>
+</div>
+</div>
+</div><div class="sp-b"></div></div>
+<div class="pg"></div>
+
+</section>
+
+<section id="tools-speaking" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves" src="deck-assets/waves_slim.png" alt="">
+<p class="eyebrow ltr">Speaking &amp; listening</p>
+<h2 class="title">‫أدوات للنطق والاستماع‬</h2>
+<div class="stage"><div class="sp-a"></div><div class="stage-in">
+<div class="mgrid trow-grid">
+<div class="frow">
+<div class="trow rise" style="--i:0"><div class="trow-top"><p class="en trow-name"><a target="_blank" rel="noopener" href="https://coach.microsoft.com"><span style="color:#0B4A44"><b>Microsoft Reading Coach</b></span></a></p><p class="badge free">‫مجاني‬</p></div><p class="trow-d">‫قصص على مستواك مع ملاحظات فورية على قراءتك.‬</p></div>
+<div class="trow rise" style="--i:1"><div class="trow-top"><p class="en trow-name"><a target="_blank" rel="noopener" href="https://readalong.google.com"><span style="color:#0B4A44"><b>Read Along by Google</b></span></a></p><p class="badge free">‫مجاني‬</p></div><p class="trow-d">‫للأطفال والمبتدئين، ويعمل بلا إنترنت بعد تحميله.‬</p></div>
+</div>
+<div class="frow">
+<div class="trow rise" style="--i:2"><div class="trow-top"><p class="en trow-name"><a target="_blank" rel="noopener" href="https://youglish.com"><span style="color:#0B4A44"><b>YouGlish</b></span></a></p><p class="badge free">‫مجاني‬</p></div><p class="trow-d">‫اسمع أي كلمة في مقاطع حقيقية من يوتيوب.‬</p></div>
+<div class="trow rise" style="--i:3"><div class="trow-top"><p class="en trow-name"><a target="_blank" rel="noopener" href="https://notebooklm.google.com"><span style="color:#0B4A44"><b>NotebookLM</b></span></a></p><p class="badge free">‫مجاني‬</p></div><p class="trow-d">‫يحوّل أي مقال أو ملف إلى حوار صوتي تستمع إليه.‬</p></div>
+</div>
+<div class="frow">
+<div class="trow rise" style="--i:4"><div class="trow-top"><p class="en trow-name"><a target="_blank" rel="noopener" href="https://labs.google/lll"><span style="color:#0B4A44"><b>Little Language Lessons</b></span></a></p><p class="badge free">‫مجاني‬</p></div><p class="trow-d">‫تجربة من Google: دروس قصيرة لأي موقف، وعبارات عامية.‬</p></div>
+<div class="trow rise" style="--i:5"><div class="trow-top"><p class="en trow-name"><a target="_blank" rel="noopener" href="https://www.languagereactor.com"><span style="color:#0B4A44"><b>Language Reactor</b></span></a></p><p class="badge fm">‫مجاني جزئيًا‬</p></div><p class="trow-d">‫ترجمة مزدوجة على يوتيوب ونتفليكس (إضافة لمتصفح Chrome).‬</p></div>
+</div>
+<div class="frow">
+<div class="trow rise" style="--i:6"><div class="trow-top"><p class="en trow-name"><a target="_blank" rel="noopener" href="https://elsaspeak.com"><span style="color:#0B4A44"><b>ELSA Speak</b></span></a></p><p class="badge fm">‫مجاني جزئيًا‬</p></div><p class="trow-d">‫مدرّب نطق متخصص في الإنجليزية.‬</p></div>
+<div class="trow rise" style="--i:7"><div class="trow-top"><p class="en trow-name"><a target="_blank" rel="noopener" href="https://www.duolingo.com"><span style="color:#0B4A44"><b>Duolingo</b></span></a></p><p class="badge fm">‫مجاني جزئيًا‬</p></div><p class="trow-d">‫دروس يومية قصيرة على شكل ألعاب وتحديات.‬</p></div>
+</div>
+</div>
+</div><div class="sp-b"></div></div>
+<div class="pg"></div>
+
+</section>
+
+<section id="offgrid" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves" src="deck-assets/waves_slim.png" alt="">
+<p class="eyebrow ltr">Offline AI on your phone</p>
+<h2 class="title">‫ذكاء اصطناعي بلا إنترنت: Off Grid‬</h2>
+<div class="stage"><div class="sp-a"></div><div class="stage-in">
+<div class="row og-row">
+<div class="card line og-what rise" style="--i:0">
+<h3>‫ما هو؟‬</h3>
+<div class="blist tc-list">
+<div class="bl"><div class="bl-dot"></div><p class="bl-t">‫تطبيق مجاني ومفتوح المصدر (رخصة MIT) لأندرويد وآيفون.‬</p></div>
+<div class="bl"><div class="bl-dot"></div><p class="bl-t">‫يشغّل نموذج ذكاء اصطناعي داخل جوالك نفسه.‬</p></div>
+<div class="bl"><div class="bl-dot"></div><p class="bl-t">‫بعد تحميل النموذج مرة واحدة يعمل بلا إنترنت، حتى في وضع الطيران.‬</p></div>
+<div class="bl"><div class="bl-dot"></div><p class="bl-t">‫محادثاتك لا تخرج من جوالك.‬</p></div>
+</div>
+<div class="og-links">
+<p class="lpill"><a target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=ai.offgridmobile"><span style="color:#FFFFFF"><b>Google Play</b></span></a></p>
+<p class="lpill"><a target="_blank" rel="noopener" href="https://apps.apple.com/app/id6759299882"><span style="color:#FFFFFF"><b>App Store</b></span></a></p>
+<p class="lpill"><a target="_blank" rel="noopener" href="https://github.com/off-grid-ai/OGAM"><span style="color:#FFFFFF"><b>GitHub</b></span></a></p>
+<div class="fsp"></div>
+</div>
+</div>
+<div class="col og-how">
+<div class="dstep rise" style="--i:1"><p class="dnum">1</p><p class="dtxt">‫حمّل التطبيق من المتجر‬</p></div>
+<div class="dstep rise" style="--i:2"><p class="dnum">2</p><p class="dtxt">‫اختر نموذجًا يناسب ذاكرة جوالك، وحمّله مرة واحدة عبر Wi-Fi‬</p></div>
+<div class="dstep rise" style="--i:3"><p class="dnum">3</p><p class="dtxt">‫فعّل وضع الطيران وجرّب: يعمل بلا إنترنت‬</p></div>
+<div class="dstep rise" style="--i:4"><p class="dnum">4</p><p class="dtxt">‫اطلب منه: شرح كلمة، تصحيح جملة، محادثة تدريبية‬</p></div>
+<div class="card sand og-warn rise" style="--i:5"><p class="og-wt">‫تنبيه: النماذج الصغيرة على الجوال أقل دقة من ChatGPT و Gemini، فتحقّق من المعلومات المهمة.‬</p></div>
+</div>
+</div>
+</div><div class="sp-b"></div></div>
+<div class="pg"></div>
+
+</section>
+
+<section id="tools-open" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves" src="deck-assets/waves_slim.png" alt="">
+<p class="eyebrow ltr">Open source</p>
+<h2 class="title">‫ركن المصادر المفتوحة‬</h2>
+<div class="stage"><div class="sp-a"></div><div class="stage-in">
+<div class="why-row rise" style="--i:0">
+<p class="pill">‫مجاني‬</p><p class="pill">‫خصوصيتك محفوظة‬</p><p class="pill">‫بعضها يعمل بلا إنترنت‬</p><p class="pill gold">‫تستطيع تطويره بنفسك‬</p>
+<div class="fsp"></div>
+</div>
+<div class="mgrid oss-grid">
+<div class="frow">
+<div class="card line oss rise" style="--i:0"><h3 class="ltr oss-n"><a target="_blank" rel="noopener" href="https://apps.ankiweb.net"><span style="color:#0B4A44"><b>Anki</b></span></a></h3><p class="cp">‫بطاقات التكرار المتباعد لحفظ الكلمات.‬</p></div>
+<div class="card line oss rise" style="--i:1"><h3 class="ltr oss-n"><a target="_blank" rel="noopener" href="https://languagetool.org"><span style="color:#0B4A44"><b>LanguageTool</b></span></a></h3><p class="cp">‫مدقّق القواعد والأسلوب.‬</p></div>
+<div class="card line oss rise" style="--i:2"><h3 class="ltr oss-n"><a target="_blank" rel="noopener" href="https://github.com/LuteOrg/lute-v3"><span style="color:#0B4A44"><b>Lute v3</b></span></a></h3><p class="cp">‫القراءة وتتبّع كلماتك الجديدة.‬</p></div>
+<div class="card line oss rise" style="--i:3"><h3 class="ltr oss-n"><a target="_blank" rel="noopener" href="https://tatoeba.org"><span style="color:#0B4A44"><b>Tatoeba</b></span></a></h3><p class="cp">‫ملايين الجمل مع ترجماتها.‬</p></div>
+</div>
+<div class="frow">
+<div class="card line oss rise" style="--i:4"><h3 class="ltr oss-n"><a target="_blank" rel="noopener" href="https://ollama.com"><span style="color:#0B4A44"><b>Ollama</b></span></a> · <a target="_blank" rel="noopener" href="https://jan.ai"><span style="color:#0B4A44"><b>Jan</b></span></a></h3><p class="cp">‫شغّل نماذج الذكاء الاصطناعي على حاسوبك.‬</p></div>
+<div class="card line oss rise" style="--i:5"><h3 class="ltr oss-n"><a target="_blank" rel="noopener" href="https://github.com/openai/whisper"><span style="color:#0B4A44"><b>Whisper</b></span></a></h3><p class="cp">‫يحوّل الصوت إلى نص، لتمارين الإملاء.‬</p></div>
+<div class="card line oss rise" style="--i:6"><h3 class="ltr oss-n"><a target="_blank" rel="noopener" href="https://github.com/off-grid-ai/OGAM"><span style="color:#0B4A44"><b>Off Grid</b></span></a></h3><p class="cp">‫ذكاء اصطناعي على جوالك بلا إنترنت.‬</p></div>
+<div class="card line oss rise" style="--i:7"><h3 class="ltr oss-n"><a target="_blank" rel="noopener" href="https://huggingface.co/hexgrad/Kokoro-82M"><span style="color:#0B4A44"><b>Kokoro TTS</b></span></a></h3><p class="cp">‫أصوات إنجليزية طبيعية لتحويل النص إلى كلام.‬</p></div>
+</div>
+</div>
+</div><div class="sp-b"></div></div>
+<div class="pg"></div>
+
+</section>
+
+<section id="s-build" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves-full" src="deck-assets/waves_full.png" alt="">
+<img class="div-emblem" src="deck-assets/emblem.png" alt="">
+<div class="div-wrap">
+<p class="div-num rise" style="--i:0">08</p>
+<h2 class="div-title rise" style="--i:1">‫اصنع أداتك بنفسك‬</h2>
+<p class="div-sub rise" style="--i:2">‫اليوم يمكنك أن تبني تطبيقًا لتعلّم اللغة بمساعدة الذكاء الاصطناعي‬</p>
+</div>
+<div class="pg"></div>
+
+</section>
+
+<section id="vibe-coding" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves" src="deck-assets/waves_slim.png" alt="">
+<p class="eyebrow ltr">Build with AI</p>
+<h2 class="title">‫من فكرة إلى تطبيق في 5 خطوات‬</h2>
+<div class="stage"><div class="sp-a"></div><div class="stage-in">
+<div class="row vs-row">
+<div class="card vs rise" style="--i:0"><div class="ico"><x-icon name="Lightbulb"><span class="xi">&#57495;</span></x-icon></div><h3>‫1. الفكرة‬</h3><p class="cp">‫ما الذي ينقصك في تعلّمك؟‬</p></div>
+<x-shape kind="arrow-left" class="farrow vs-arrow"></x-shape>
+<div class="card vs rise" style="--i:1"><div class="ico"><x-icon name="Chat"><span class="xi">&#57393;</span></x-icon></div><h3>‫2. الوصف‬</h3><p class="cp">‫اشرح الفكرة للذكاء الاصطناعي بدقة‬</p></div>
+<x-shape kind="arrow-left" class="farrow vs-arrow"></x-shape>
+<div class="card vs rise" style="--i:2"><div class="ico"><x-icon name="Code"><span class="xi">&#57416;</span></x-icon></div><h3>‫3. الكود‬</h3><p class="cp">‫يكتب لك التطبيق كاملًا‬</p></div>
+<x-shape kind="arrow-left" class="farrow vs-arrow"></x-shape>
+<div class="card vs rise" style="--i:3"><div class="ico"><x-icon name="Wrench"><span class="xi">&#57613;</span></x-icon></div><h3>‫4. التجربة‬</h3><p class="cp">‫جرّب، واطلب التحسين خطوة بخطوة‬</p></div>
+<x-shape kind="arrow-left" class="farrow vs-arrow"></x-shape>
+<div class="card vs rise" style="--i:4"><div class="ico gold"><x-icon name="Globe"><span class="xi">&#57474;</span></x-icon></div><h3>‫5. النشر‬</h3><p class="cp">‫مجانًا على <a target="_blank" rel="noopener" href="https://pages.github.com"><span style="color:#0F7F6C"><b>GitHub Pages</b></span></a>‬</p></div>
+</div>
+<div class="row vs-bottom">
+<p class="prompt vs-prompt rise" style="--i:5">Build a simple web game that shows me one of these 20 English words at a time, says it aloud, and asks me to type it. Keep score and repeat the words I get wrong.</p>
+<div class="card sand vs-ideas rise" style="--i:6"><h3>‫أفكار لتطبيقك‬</h3><p class="cp">‫لعبة بطاقات لكلماتك · اختبار للأزمنة · تطبيق إملاء · قاموس لكلماتك الصعبة‬</p></div>
+</div>
+</div><div class="sp-b"></div></div>
+<div class="pg"></div>
+
+</section>
+
+<section id="tarteel" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves" src="deck-assets/waves_slim.png" alt="">
+<p class="eyebrow ltr">Inspired by Tarteel</p>
+<h2 class="title">‫الفكرة: ماذا لو طبّقنا فكرة «ترتيل» على الإنجليزية؟‬</h2>
+<div class="stage"><div class="sp-a"></div><div class="stage-in">
+<div class="row tt-row">
+<div class="card line grow rise" style="--i:0">
+<h3>‫تطبيق <a target="_blank" rel="noopener" href="https://www.tarteel.ai"><span style="color:#0B4A44"><b>ترتيل Tarteel</b></span></a> · لتلاوة القرآن الكريم‬</h3>
+<div class="blist tt-list">
+<div class="bl"><div class="bl-dot"></div><p class="bl-t">‫يستمع لتلاوتك ويتابعك كلمة بكلمة.‬</p></div>
+<div class="bl"><div class="bl-dot"></div><p class="bl-t">‫ينبّهك إلى الكلمة الخاطئة أو المتروكة.‬</p></div>
+<div class="bl"><div class="bl-dot"></div><p class="bl-t">‫يخفي الآيات لتختبر حفظك.‬</p></div>
+<div class="bl"><div class="bl-dot"></div><p class="bl-t">‫يحفظ سجلّ أخطائك لتراجعها.‬</p></div>
+<div class="bl"><div class="bl-dot"></div><p class="bl-t">‫أكثر من 15 مليون مستخدم.‬</p></div>
+</div>
+<p class="small">‫التنبيه على الأخطاء وإخفاء الآيات وسجلّ الأخطاء من مزايا الاشتراك المدفوع.‬</p>
+</div>
+<x-shape kind="arrow-left" class="farrow tt-arrow"></x-shape>
+<div class="card deep grow rise" style="--i:1">
+<h3>‫<a target="_blank" rel="noopener" href="https://mohd-echoread.web.app/"><span style="color:#FFFFFF"><b>EchoRead</b></span></a> · للغة الإنجليزية‬</h3>
+<div class="blist tt-list light">
+<div class="bl"><div class="bl-dot"></div><p class="bl-t">‫يستمع لقراءتك ويلوّن كل كلمة فورًا.‬</p></div>
+<div class="bl"><div class="bl-dot"></div><p class="bl-t">‫ينبّهك إلى الخطأ والتخطّي والنطق «القريب».‬</p></div>
+<div class="bl"><div class="bl-dot"></div><p class="bl-t">‫وضع الحفظ: النص مخفي ويظهر عند نطقه صحيحًا.‬</p></div>
+<div class="bl"><div class="bl-dot"></div><p class="bl-t">‫يحفظ كلماتك الصعبة لتراجعها.‬</p></div>
+<div class="bl"><div class="bl-dot"></div><p class="bl-t">‫مجاني بالكامل، ويعمل في المتصفح والجوال.‬</p></div>
+</div>
+</div>
+</div>
+</div><div class="sp-b"></div></div>
+<div class="pg"></div>
+
+</section>
+
+<section id="echoread" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves" src="deck-assets/waves_slim.png" alt="">
+<p class="eyebrow ltr">Read aloud, and AI follows you word by word</p>
+<h2 class="title">‫تعرّفوا على EchoRead‬</h2>
+<div class="stage"><div class="sp-a"></div><div class="stage-in">
+<div class="row er-row">
+<div class="col er-feats">
+<div class="feat rise" style="--i:0"><div class="ico feat-ico"><x-icon name="Book"><span class="xi">&#57373;</span></x-icon></div><div><h3 class="feat-h">‫اقرأ وتابِع‬</h3><p class="feat-p">‫تلوين فوري لكل كلمة، مع الدقة والسرعة.‬</p></div></div>
+<div class="feat rise" style="--i:1"><div class="ico gold feat-ico"><x-icon name="Lock"><span class="xi">&#57505;</span></x-icon></div><div><h3 class="feat-h">‫وضع الإتقان‬</h3><p class="feat-p">‫لا تنتقل حتى تنطق الكلمة صحيحة.‬</p></div></div>
+<div class="feat rise" style="--i:2"><div class="ico feat-ico"><x-icon name="Play"><span class="xi">&#57537;</span></x-icon></div><div><h3 class="feat-h">‫استمع وكرّر‬</h3><p class="feat-p">‫جملة بجملة، مع تحدّي الـ 50 تكرارًا.‬</p></div></div>
+<div class="feat rise" style="--i:3"><div class="ico gold feat-ico"><x-icon name="Key"><span class="xi">&#57489;</span></x-icon></div><div><h3 class="feat-h">‫وضع الحفظ‬</h3><p class="feat-p">‫النص مخفي ويظهر عند نطقه صحيحًا.‬</p></div></div>
+<div class="feat rise" style="--i:4"><div class="ico feat-ico"><x-icon name="Activity"><span class="xi">&#57344;</span></x-icon></div><div><h3 class="feat-h">‫تحدّي الأصوات‬</h3><p class="feat-p">‫P/B و V/F و CH/SH و TH.‬</p></div></div>
+<div class="feat rise" style="--i:5"><div class="ico gold feat-ico"><x-icon name="Lightbulb"><span class="xi">&#57495;</span></x-icon></div><div><h3 class="feat-h">‫مدرّب للناطقين بالعربية‬</h3><p class="feat-p">‫يشخّص الخطأ وينصحك بالعربية.‬</p></div></div>
+</div>
+<div class="er-shot fade" style="--i:2">
+<img class="er-img" src="deck-assets/shot_reading_up.png" alt="لقطة من تطبيق EchoRead أثناء قراءة نص A Weekend in AlUla: الكلمات المقروءة صحيحة باللون الأخضر، وكلمات قريبة بالأصفر، والكلمة التالية مظللة">
+<div class="er-legend">
+<p class="lg ok">‫صحيح‬</p><p class="lg cl">‫قريب‬</p><p class="lg bd">‫خطأ‬</p><p class="lg sk">‫تخطّيت‬</p>
+<div class="fsp"></div>
+</div>
+</div>
+</div>
+</div><div class="sp-b"></div></div>
+<div class="pg"></div>
+
+</section>
+
+<section id="how-it-works" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves" src="deck-assets/waves_slim.png" alt="">
+<p class="eyebrow ltr">How it works</p>
+<h2 class="title">‫كيف يعمل؟ من صوتك إلى كلمات ملوّنة‬</h2>
+<div class="stage"><div class="sp-a"></div><div class="stage-in">
+<div class="row hw-row">
+<div class="card hw rise" style="--i:0"><div class="ico"><x-icon name="Activity"><span class="xi">&#57344;</span></x-icon></div><h3>‫صوتك‬</h3><p class="cp">‫تقرأ النص بصوت عالٍ‬</p></div>
+<x-shape kind="arrow-left" class="farrow hw-arrow"></x-shape>
+<div class="card hw rise" style="--i:1"><div class="ico"><x-icon name="Cloud"><span class="xi">&#57412;</span></x-icon></div><h3>‫التعرّف على الكلام‬</h3><p class="cp">‫يحوّل الصوت إلى نص (Speech-to-Text)‬</p></div>
+<x-shape kind="arrow-left" class="farrow hw-arrow"></x-shape>
+<div class="card hw rise" style="--i:2"><div class="ico gold"><x-icon name="Search"><span class="xi">&#57555;</span></x-icon></div><h3>‫خوارزمية المطابقة‬</h3><p class="cp">‫تقارن ما قلته بالنص كلمة بكلمة‬</p></div>
+<x-shape kind="arrow-left" class="farrow hw-arrow"></x-shape>
+<div class="card hw rise" style="--i:3"><div class="ico"><x-icon name="CheckCircle"><span class="xi">&#57404;</span></x-icon></div><h3>‫تلوين ونصيحة‬</h3><p class="cp">‫أخضر وأصفر وأحمر، مع تشخيص بالعربية‬</p></div>
+</div>
+<div class="row hw-bottom">
+<div class="card sand grow rise" style="--i:4"><h3>‫ذكاء في المطابقة‬</h3><p class="cp">‫يتسامح مع التكرار وتصحيح النفس، والأرقام (two = 2)، والاختصارات (I'm = I am)، والكلمات المتشابهة صوتًا (their / there).‬</p></div>
+<div class="card grow rise" style="--i:5"><h3>‫والصوت النموذجي‬</h3><p class="cp">‫زر «استمع» يقرأ النص بصوت إنجليزي ويظلّل الكلمات، لتقلّده ثم تقرأ أنت.‬</p></div>
+<div class="card line grow rise" style="--i:6"><h3>‫صفحة ويب واحدة‬</h3><p class="cp">‫HTML و CSS و JavaScript، بلا خادم. يعمل على Chrome و Edge و Safari، ومنشور مجانًا على <a target="_blank" rel="noopener" href="https://mohd-echoread.web.app/"><span style="color:#0F7F6C"><b>Firebase</b></span></a>.‬</p></div>
+</div>
+</div><div class="sp-b"></div></div>
+<div class="pg"></div>
+
+</section>
+
+<section id="demo" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves" src="deck-assets/waves_slim.png" alt="">
+<p class="eyebrow ltr">Live demo</p>
+<h2 class="title">‫جرّبوه الآن!‬</h2>
+<div class="stage"><div class="sp-a"></div><div class="stage-in">
+<div class="row demo-row">
+<div class="col demo-steps">
+<div class="dstep rise" style="--i:0"><p class="dnum">1</p><p class="dtxt">‫امسح الرمز، أو افتح الرابط في Chrome أو Edge أو Safari‬</p></div>
+<div class="dstep rise" style="--i:1"><p class="dnum">2</p><p class="dtxt">‫اختر نصًا على مستواك‬</p></div>
+<div class="dstep rise" style="--i:2"><p class="dnum">3</p><p class="dtxt">‫اضغط الميكروفون واقرأ بصوت واضح‬</p></div>
+<div class="dstep rise" style="--i:3"><p class="dnum">4</p><p class="dtxt">‫شاهد الكلمات تتلوّن، واضغط أي كلمة لتتعلّمها‬</p></div>
+<div class="card deep demo-chal rise" style="--i:4"><h3>‫التحدّي‬</h3><p class="cp">‫أول من يحصل على ثلاث نجوم في نص «A Weekend in AlUla» يكتب اسمه في الدردشة!‬</p></div>
+</div>
+<img class="demo-phone fade" style="--i:2" src="deck-assets/shot_phone_up.png" alt="لقطة من EchoRead على الجوال أثناء قراءة نص My Morning">
+<div class="col demo-qr fade" style="--i:3">
+<img class="qr-img" src="deck-assets/qr_echoread_firebase.png" alt="رمز QR لفتح تطبيق EchoRead">
+<p class="qr-cap">‫امسح الرمز لفتح EchoRead‬</p>
+<p class="qr-url en">mohd-echoread.web.app</p>
+<p class="pdf-btn">‫<a target="_blank" rel="noopener" href="https://mohd-echoread.web.app/"><span style="color:#FFFFFF"><b>افتح EchoRead ↗</b></span></a>‬</p>
+</div>
+</div>
+</div><div class="sp-b"></div></div>
+<div class="pg"></div>
+
+</section>
+
+<section id="daily-plan" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves" src="deck-assets/waves_slim.png" alt="">
+<p class="eyebrow ltr">Your daily routine</p>
+<h2 class="title">‫خطتك اليومية: 30 دقيقة مع الذكاء الاصطناعي‬</h2>
+<div class="stage"><div class="sp-a"></div><div class="stage-in">
+<div class="grid4 dp-grid">
+<div class="card dp rise" style="--i:0"><p class="dp-min">‫5<span class="dp-u"> دقائق</span>‬</p><h3>‫مفردات‬</h3><p class="cp">‫راجع بطاقات <a target="_blank" rel="noopener" href="https://apps.ankiweb.net"><span style="color:#0F7F6C"><b>Anki</b></span></a> التي يصنعها لك الذكاء الاصطناعي.‬</p></div>
+<div class="card dp rise" style="--i:1"><p class="dp-min">‫10<span class="dp-u"> دقائق</span>‬</p><h3>‫استماع وترديد‬</h3><p class="cp">‫<a target="_blank" rel="noopener" href="https://mohd-echoread.web.app/"><span style="color:#0F7F6C"><b>EchoRead</b></span></a> أو بودكاست: استمع ثم كرّر الجملة.‬</p></div>
+<div class="card dp rise" style="--i:2"><p class="dp-min">‫10<span class="dp-u"> دقائق</span>‬</p><h3>‫محادثة صوتية‬</h3><p class="cp">‫<a target="_blank" rel="noopener" href="https://gemini.google.com"><span style="color:#0F7F6C"><b>Gemini Live</b></span></a> أو <a target="_blank" rel="noopener" href="https://chatgpt.com"><span style="color:#0F7F6C"><b>ChatGPT</b></span></a>: محادثة ولعب أدوار.‬</p></div>
+<div class="card dp rise" style="--i:3"><p class="dp-min">‫5<span class="dp-u"> دقائق</span>‬</p><h3>‫كتابة‬</h3><p class="cp">‫اكتب يومياتك، ثم اطلب مراجعتها دون أن يعيد كتابتها.‬</p></div>
+</div>
+<div class="card deep dp-motto rise" style="--i:4"><p class="dp-mt">‫كن مندفعًا للغة الإنجليزية بجنون! استمع وكرّر كل جملة بصوتك 50 مرة على الأقل، وفكّر بالإنجليزية.‬</p></div>
+</div><div class="sp-b"></div></div>
+<div class="pg"></div>
+
+</section>
+
+<section id="homework" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves" src="deck-assets/waves_slim.png" alt="">
+<p class="eyebrow ltr">Homework</p>
+<h2 class="title">‫الواجب‬</h2>
+<div class="stage"><div class="sp-a"></div><div class="stage-in">
+<div class="row hwk-row">
+<div class="col hw-list">
+<div class="hw-item rise" style="--i:0"><p class="hw-n">1</p><p class="hw-t">‫اقرأ نصًا واحدًا يوميًا في <a target="_blank" rel="noopener" href="https://mohd-echoread.web.app/"><span style="color:#0F7F6C"><b>EchoRead</b></span></a> حتى تحصل على ثلاث نجوم.‬</p></div>
+<div class="hw-item rise" style="--i:1"><p class="hw-n">2</p><p class="hw-t">‫جرّب الأمر الجاهز مع <a target="_blank" rel="noopener" href="https://chatgpt.com"><span style="color:#0F7F6C"><b>ChatGPT</b></span></a> أو <a target="_blank" rel="noopener" href="https://gemini.google.com"><span style="color:#0F7F6C"><b>Gemini</b></span></a>، ودعه يكتشف مستواك.‬</p></div>
+<div class="hw-item rise" style="--i:2"><p class="hw-n">3</p><p class="hw-t">‫10 دقائق محادثة صوتية يوميًا (لعب أدوار).‬</p></div>
+<div class="hw-item rise" style="--i:3"><p class="hw-n">4</p><p class="hw-t">‫اكتب فقرة يوميًا واطلب مراجعتها، دون أن يعيد كتابتها.‬</p></div>
+<div class="hw-item rise" style="--i:4"><p class="hw-n">5</p><p class="hw-t">‫ثبّت <a target="_blank" rel="noopener" href="https://github.com/off-grid-ai/OGAM"><span style="color:#0F7F6C"><b>Off Grid</b></span></a> أو <a target="_blank" rel="noopener" href="https://apps.ankiweb.net"><span style="color:#0F7F6C"><b>Anki</b></span></a> على جوالك.‬</p></div>
+</div>
+<div class="card sand hw-side rise" style="--i:5"><div class="ico gold"><x-icon name="Star"><span class="xi">&#57575;</span></x-icon></div><h3>‫تذكّر دائمًا‬</h3><p class="cp">‫اسأل: ماذا؟ وكيف؟ ولماذا؟ واستخدم الذكاء الاصطناعي معلّمًا يراجعك، لا كاتبًا ينوب عنك. ولا تنسَ أن تدعو الله أن يوفّقك.‬</p></div>
+</div>
+</div><div class="sp-b"></div></div>
+<div class="pg"></div>
+
+</section>
+
+<section id="thanks" data-transition="fade">
+<img class="bg-band" src="deck-assets/band_top.jpg" alt="">
+<img class="bg-waves-full" src="deck-assets/waves_full.png" alt="">
+<img class="th-logo" src="deck-assets/logo_aafaq.png" alt="شعار جمعية آفاق للمبادرات المجتمعية">
+<img class="th-logo2" src="deck-assets/logo_mustaqbal2.png" alt="شعار آفاق المستقبل">
+<div class="th2-block">
+<h2 class="th2-title rise" style="--i:0">‫شكرًا لكم‬</h2>
+<p class="th2-sub rise" style="--i:1">‫أسئلتكم؟‬</p>
+<div class="th2-prof rise" style="--i:2">
+<img class="th2-badge" src="deck-assets/badge_640.png" alt="شعار «الإنجليزية بالذكاء الاصطناعي مع الأستاذ محمد الهاشم»">
+<div><p class="th2-name">‫أ. محمد نجيب الهاشم‬</p><p class="th2-role">‫مهندس مدني · أخصائي أول في علم البيانات · مدرّب لغة إنجليزية منذ 2016‬</p></div>
+</div>
+<div class="cprow rise" style="--i:3">
+<div class="cpill"><img src="deck-assets/icon_whatsapp.png" alt="واتساب"><p>‫<a target="_blank" rel="noopener" href="https://whatsapp.com/channel/0029Vb9blRRBPzjZ4jjSIY3M"><span style="color:#0B4A44"><b>قناة الواتساب</b></span></a>‬</p></div>
+<div class="cpill"><img src="deck-assets/icon_telegram.png" alt="تيليجرام"><p>‫<a target="_blank" rel="noopener" href="https://t.me/profesorclub"><span style="color:#0B4A44"><b>تيليجرام · الإنجليزية</b></span></a>‬</p></div>
+<div class="cpill"><img src="deck-assets/icon_telegram.png" alt="تيليجرام"><p>‫<a target="_blank" rel="noopener" href="https://t.me/TechMohd"><span style="color:#0B4A44"><b>تيليجرام · التقنية</b></span></a>‬</p></div>
+<div class="fsp"></div>
+</div>
+<div class="cprow rise" style="--i:4">
+<div class="cpill"><img src="deck-assets/icon_linkedin.png" alt="لينكدإن"><p><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/mohammed-najeeb-al-hashem"><span style="color:#0B4A44"><b>LinkedIn</b></span></a></p></div>
+<div class="cpill"><img src="deck-assets/icon_x.png" alt="X"><p><a target="_blank" rel="noopener" href="https://x.com/MN_Alhashem"><span style="color:#0B4A44"><b>@MN_Alhashem</b></span></a></p></div>
+<div class="fsp"></div>
+</div>
+</div>
+<div class="th2-pdf rise" style="--i:5">
+<p class="pdf-h">‫خذ العرض معك‬</p>
+<p class="pdf-p">‫امسح الرمز لتحميله PDF على جوالك‬</p>
+<img class="pdf-qr" src="deck-assets/qr_deck_pdf.png" alt="رمز QR لتحميل العرض بصيغة PDF">
+<p class="pdf-btn">‫<a target="_blank" rel="noopener" href="https://mohdlive.github.io/EchoRead/deck.pdf"><span style="color:#FFFFFF"><b>⬇ تحميل PDF</b></span></a>‬</p>
+</div>
+<div class="pg"></div>
+
+</section>
+</div><div id="bar"></div><div id="ui"><button id="prev" aria-label="السابق">‹</button><span id="count"></span><button id="next" aria-label="التالي">›</button><button id="fbtn" title="ملء الشاشة (F)">⛶</button></div><script>
+(function () {
+  var stage = document.getElementById('stage');
+  var slides = [].slice.call(stage.children);
+  var n = slides.length, cur = 0;
+  slides.forEach(function (s, k) { s.style.counterReset = 'page ' + k; });   // slide numbers, since hidden slides are not counted
+  function fit() {
+    var s = Math.min(window.innerWidth / 1920, window.innerHeight / 1080);
+    stage.style.transform = 'translate(-50%, -50%) scale(' + s + ')';
+  }
+  function frags(i) { return [].slice.call(slides[i].querySelectorAll('.fragment')); }
+  function show(i, allFrags) {
+    cur = Math.max(0, Math.min(n - 1, i));
+    slides.forEach(function (s, k) { s.classList.toggle('active', k === cur); });
+    frags(cur).forEach(function (f) { f.classList.toggle('visible', !!allFrags); });
+    document.getElementById('count').textContent = (cur + 1) + ' / ' + n;
+    document.getElementById('bar').style.width = ((cur + 1) / n * 100) + '%';
+    if (location.hash !== '#' + (cur + 1)) history.replaceState(null, '', '#' + (cur + 1));
+  }
+  function next() {
+    var hidden = frags(cur).filter(function (f) { return !f.classList.contains('visible'); });
+    if (hidden.length) { hidden[0].classList.add('visible'); return; }
+    if (cur < n - 1) show(cur + 1, false);
+  }
+  function prev() {
+    var shown = frags(cur).filter(function (f) { return f.classList.contains('visible'); });
+    if (shown.length) { shown[shown.length - 1].classList.remove('visible'); return; }
+    if (cur > 0) show(cur - 1, true);
+  }
+  function full() {
+    if (!document.fullscreenElement) { (document.documentElement.requestFullscreen || function () {}).call(document.documentElement); }
+    else if (document.exitFullscreen) document.exitFullscreen();
+  }
+  document.addEventListener('keydown', function (e) {
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    var k = e.key;
+    if (k === 'ArrowRight' || k === 'ArrowDown' || k === 'PageDown' || k === ' ' || k === 'Enter' || k === 'n' || k === 'N') { e.preventDefault(); next(); }
+    else if (k === 'ArrowLeft' || k === 'ArrowUp' || k === 'PageUp' || k === 'Backspace' || k === 'p' || k === 'P') { e.preventDefault(); prev(); }
+    else if (k === 'Home') show(0, false);
+    else if (k === 'End') show(n - 1, true);
+    else if (k === 'f' || k === 'F') full();
+    else if (k === 'h' || k === 'H') document.body.classList.toggle('hide-ui');
+  });
+  document.getElementById('next').onclick = next;
+  document.getElementById('prev').onclick = prev;
+  document.getElementById('fbtn').onclick = full;
+  var tx = null;
+  document.addEventListener('touchstart', function (e) { document.body.classList.add('touch'); tx = e.touches[0].clientX; }, { passive: true });
+  document.addEventListener('touchend', function (e) {
+    if (tx === null) return;
+    var dx = e.changedTouches[0].clientX - tx; tx = null;
+    if (Math.abs(dx) > 50) { if (dx < 0) next(); else prev(); }
+  }, { passive: true });
+  window.addEventListener('resize', fit);
+  window.addEventListener('hashchange', function () { var h = parseInt(location.hash.slice(1), 10); if (h && h - 1 !== cur) show(h - 1, false); });
+  fit();
+  var h0 = parseInt(location.hash.slice(1), 10);
+  show(h0 ? h0 - 1 : 0, false);
+})();
+</script></body></html>

@@ -16,3 +16,11 @@ This repository only hosts the workshop deck and poster, and forwards the old li
 - X: https://x.com/MN_Alhashem
 
 © 2026 Mohammed Najeeb Al-Hashem. The deck and poster are shared for the attendees' personal use. All rights reserved.
+
+
+## 🎞️ عرض الورشة · Workshop slides
+
+- https://mohd-echoread.web.app/deck
+- https://mohdlive.github.io/EchoRead/deck.html
+
+→ / Space: التالي · next · ← السابق · back · F: ملء الشاشة · full screen
